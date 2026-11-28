@@ -1,10 +1,10 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 291.5,
-  "closure_signals": 23,
-  "articles_scanned": 217,
-  "updated": "2026-11-28T09:40:20.144596+00:00",
+  "tension_index": 269.1,
+  "closure_signals": 22,
+  "articles_scanned": 220,
+  "updated": "2026-11-28T17:53:42.255194+00:00",
   "headlines": [
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
@@ -21,7 +21,7 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVN2MXVZem9YSlRvSmsxbjA2ZTBuRHVHYnk2Yk9UcDJpTkVoYWFXZmx1WmhNQy1KS3REZTVDNEpOVmpYOGlvZWN2eWc4MlZXMzRIM09ESXdGWUNzWi1FdGFhVnZma3Z3amdma0hkcUhHZ1lNdWltbE9iamdzejlsRGtOcw?oc=5",
       "source": "cwibc.co.id",
       "published": "2026-11-26T18:27:00+00:00",
-      "score": 8.24,
+      "score": 7.83,
       "tags": [
         "closure",
         "tension"
@@ -32,7 +32,18 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEJhTmlVYTZ4eDIxTklnRFc3aTZJM1NvQjk2VHBzaFd2OTgwMzZGRTA4WXFxQ3Q3TW5HRGlvd1ZzTVFjRlkwVWFDazVnWU1mLXRFd0QxUXhNaGl0cE5MX2cwM2ZKMDFJdzRJUHhnOU53MkJyQW5DR3V1RXJEQVVMSTA4QnFCcDl4dm0tT2FXYTVrWVZaMVFv?oc=5",
       "source": "safety4sea",
       "published": "2026-11-26T11:42:48+00:00",
-      "score": 7.9,
+      "score": 7.49,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "Iran says two more tankers struck mines in Strait of Hormuz - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQm9GSUZwazJFa0tpclBScmlTRDk3UWdfdmhzQlVjbzYycU1wV3ZWTlAzcGlyMjJkYWRuR3BYWElqOVJWQnctSksyZjgtYlBYNkpmT3hBVFQySTNucGttSGdrUFB5RDMxcG14aEpOMHlzczB5YWVtM2NWOUhJX3ZFT3U2U0tRYkV0Slpz?oc=5",
+      "source": "Yahoo",
+      "published": "2026-11-26T11:18:39+00:00",
+      "score": 7.47,
       "tags": [
         "closure",
         "tension"
@@ -43,17 +54,7 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVhlT0tiT3lxMnBwNEFJZnBQeDEtX2dCRjloQTRWdmVqaEM1aDBUcU1VOTZJWVk3MFVpbkxyQU1acVZXcnMyWEkyMk0zclFUcmc1OEtlSGpaVlhSbDY5WW5xQmJfcEZWMmV1Sll3b2ZiQmg1Tkl0VEg2RUNrMXVfaFI2d2c?oc=5",
       "source": "Yahoo",
       "published": "2026-11-26T16:07:38+00:00",
-      "score": 7.22,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Tanker hit in Strait of Hormuz as Iran moves to close strait further - NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEtQN0owRDJnNHduRmNKbUJEdXdBQlZJNUw5UWpZMFJGeXFIY3B3T2dzNGJWLVZTNmFJQlF0UmF1Q3ZwV1lvaFFTd0RRTzNBR3FZQnVnSnhZUjV0VHVQa3MtX2RscjdKOXp4Sm9PYjM0OUhsUFN1WFpMRFZHYUhlR3ppLVlkXzJibVBxWnpoSFJ4SXA1NXRoUWdpQy16R1JCUnhqbUtUMldVRTJGb2JwVnFsa3d1X1ByVWZ2MnZEMm91TDNsYUJtQUVR?oc=5",
-      "source": "NewsNation",
-      "published": "2026-11-26T16:07:38+00:00",
-      "score": 7.22,
+      "score": 6.85,
       "tags": [
         "closure"
       ]
@@ -63,10 +64,20 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kX25ETHFjZzFuaTN3SnJrLWpYckhEWk8xT1UxdUtlLUpCdTNaYS1JSEVkclNaOUVrczF1VWIzR3h2OG5rOGxIT1hsb0hraWVCcGc?oc=5",
       "source": "Iran International",
       "published": "2026-11-25T15:34:57+00:00",
-      "score": 6.9,
+      "score": 6.48,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "Iran says two oil tankers hit naval mines in Strait of Hormuz, catch fire - Daijiworld",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yRTMtMmNJRy0zRHZLcC1RWG9GTmZWVXdpamNtUnJydi1mVVA4VFJiYXpad1dJSlZKOFZjdWk5ZmR5OE1kOE9tVjlMSnNPbmdiVVpQdHloRG9acl96WDBEcFA3N3U?oc=5",
+      "source": "Daijiworld",
+      "published": "2026-11-28T15:39:06+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -94,7 +105,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzNrQmNWcWpUMXpxZFdwcTBjUmFXQkVHWFdpYVhxT1ZSZkFFb0ctanlJQ0tEdWYwemtsbEZoZ2w1VHg4WS15V0NRTkl4dVI1VWQyVmVOdEl6RE4xZ29iZTMxUG42RmNHOWROUWNlakN5WEI2WTN6SXZjdS1WT21aZjdIeUhZQm82eWtyMGMyenR0QTdFYlJz?oc=5",
       "source": "ASHARQ AL-AWSAT English",
       "published": "2026-11-27T17:37:30+00:00",
-      "score": 6.0,
+      "score": 5.99,
       "tags": [
         "closure"
       ]
@@ -104,7 +115,7 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSk9NTlFNdnZKaTNNMG1Za3QxelVZVzdINElXWm1NLXFaT1I3b2w1eGhLOUYyUTA4Qy1BN2ZZM1RTQWJWSmdDRlY0OG9IeURFeElLUlhQYWlJd3ljbEg0SHpEUzlMXzdLbWF6bEJvWVVLbE5BLXVjWXFOeGFPRy1kNUMzVDZzaTdjUWhyWFhkR0RhZjFVVXRjLVB3dzkzNlUyR3BqTWcyYWVocXBNYW82TmJRQk1Tb195UzBhR2NSU0Y5Q1haUTRTbjYwODZ2WW5PcWxaY2FKQmwwYnpsUGgwMGpGWUV3VVQyb1E?oc=5",
       "source": "NewsCord",
       "published": "2026-11-27T17:28:04+00:00",
-      "score": 6.0,
+      "score": 5.99,
       "tags": [
         "closure"
       ]
@@ -114,17 +125,7 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QRHg5cHFLVTAxWnY2WXd3R0REM1pjU2R3ZDFfU1phZnZ4dW9aNzU5ckFEQndQWUZDS2piVEhUQV9Ta2dpVW5SSHhHQUNJSl9aMWZBajlEMUFmUERNbDVGN0R2Y9IBaEFVX3lxTFBHRTN4LXdWYlF3ZUp1Yk1sNkdFZ1hwVVRHa3dzdFB6NmpNY2dOblFmeGNMaWlYLXBxeUstR1QyUFEwdXlfREhMS1JqUk15Q3ExNzZ0U3hpbnVOdnkwOWNaWnVSTVh2OGpi?oc=5",
       "source": "LiveNOW from FOX",
       "published": "2026-11-27T16:38:05+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran claims tanker hit mine in Strait of Hormuz - Egyptian Gazette",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDJMcGtEZG5fZ3luVC1qNFE5WUo3b1ZsLTVvTzlEUUVoMlIyWl9aUTVkb295aktuZWVFbU90Q3Z6aDV6aGNhZkdkTV9mZXFhaUlwN2dkbGs3aE9nOE4zWThRQ3RlMFZ3TEhPR01qclh4ZjlrQUpOeTBJYlRhbnlETi1PYjZicHN0aDFV?oc=5",
-      "source": "Egyptian Gazette",
-      "published": "2026-11-27T14:11:51+00:00",
-      "score": 6.0,
+      "score": 5.96,
       "tags": [
         "closure"
       ]
