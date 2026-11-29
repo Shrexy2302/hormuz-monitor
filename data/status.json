@@ -1,16 +1,26 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 288.6,
-  "closure_signals": 21,
-  "articles_scanned": 221,
-  "updated": "2026-11-29T03:51:46.312326+00:00",
+  "tension_index": 318.4,
+  "closure_signals": 32,
+  "articles_scanned": 211,
+  "updated": "2026-11-29T12:50:59.829481+00:00",
   "headlines": [
+    {
+      "title": "Iran will keep Strait of Hormuz closed until conditions met - NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0RBQUc5TGxrRFlRaXBBOTBZQm81U2RWTDN1d2phcUE3X0ZJeG4yY19YNlVNdTJoN2t6WGE3NnhIMlcyMTQxcktWR0NtdHlsVTFYbmxhSzQ0c2tDazB2MllQZFBxSHc4cE9XQnBBemFRNlRZbDBTLU0zWUdkdjRJa2lXdERaUVJDak5ETFV6WUwxbkt6bEg0TF82bkpIa3BaTDJ4c25jTQ?oc=5",
+      "source": "NewsBytes",
+      "published": "2026-11-29T06:19:38+00:00",
+      "score": 10.0,
+      "tags": [
+        "closure"
+      ]
+    },
     {
       "title": "Is the Strait of Hormuz closed? Iran says it stays shut until its terms are met - Nacionale",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTdnR3l2MnkwS0VnZHlIeWJrVFRIYzJ1N0t3OXFVNUItSXVXcW50YWViNnF5YmNXRzBYVTROdTR2ekZHUmpKUkN2X1c0RWZkbFNZd3p1ZUoxSThuZTBVTGFqZjFvaksxREJVTkFqeVF3bm4xb2FxeFF1YzRTU1ZhWGp5TEhRTmNSXzJvNFAxM1JrZGNTZXZtcWp4M3p1S1dYTW9tOHB0RGdrRzJVV18yMTNOYUc4RXdMUk5n?oc=5",
       "source": "Nacionale",
-      "published": "2026-11-29T00:20:20+00:00",
+      "published": "2026-11-29T00:20:00+00:00",
       "score": 10.0,
       "tags": [
         "closure"
@@ -21,9 +31,42 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-11-27T21:31:43+00:00",
-      "score": 9.65,
+      "score": 9.15,
       "tags": [
         "closure"
+      ]
+    },
+    {
+      "title": "Iran Reports Tanker Fire After Naval Mine Strike East Of Strait Of Hormuz - News Mobile",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlJrdkxYcDVSdVN0d1piS3I3ZE5JYVlTZmlUZXd1alRTbkNYQkZJQjlDcVJkeTkyOWdLY2Y0MldkYUxkOUNWZHB3bldqR25yM2dpQ1plWndfY0I3MXNPcm5pWVFQNkJmcEJCVWg5OEVKVFhqMTF4NW1hSEdhOGR6RkluWkt2eGEzTFJHekxGdFNqSjFMX1hnYlZuOTFBU05ZaHpzc21FVnpXdw?oc=5",
+      "source": "News Mobile",
+      "published": "2026-11-29T11:46:59+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "Violating Tanker Strikes Sea Mine in Strait of Hormuz - Tasnim",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeW45Y2RJZGppandRbTktd2hCSjExX0dQWndzOFFvXzFuMnFlVmNBX1RlS0RLYVRBRDBZbDBiMG9tVFc3YmdxNHhOVy1tSE5ldnFpWTQwR0V3ZlRNUEt6WjI1SjA0Rk1hWnk1X3VNcDdlUmtiV3J4bGNESF8wM1hodV90VUtYNW8zbk5QUjQ2X2VUd09HblpHUDJMMi1nVEhMUlduXzdZZG9aZ9IBrwFBVV95cUxQcWhEZWR3c0xZbUNlMm5rVE5la0NqQVREbmVYSmRaZmp1WHU1VnZkQWVjNV9lbDlVSE9TSE1leUl0NHVRMWYyZGhvb0RSeEdpSWdMUnp0cUNKYjhDRnFaSzJpRlU4LV9IN0VHV2NVRkdIeDJndU4wWkE2eVk0WlpkRFE5ZGxGYWtqRGZHYXBidXVyUGthSV9rSFBUVGJxaV9SczdXc0ZCeUZqZmRHMmFZ?oc=5",
+      "source": "Tasnim",
+      "published": "2026-11-29T07:11:13+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "Iran\u2019s Army Navy Says Tanker Struck Mine and Caught Fire in Strait of Hormuz: how 5 outlets framed it - NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaTQ2Q0RNd19Nb2JFSEh1STg1V2Raa0IxcWZWWVRHN3NtcnBrY0xJUGVaMU5BZk84QXBtS2RHOUc1Y19SeWVXekJGakhrQ2FIelkzZFRQWEdjRm11YkNWVk5ZcE1IalpPZlluQU9IMkp1ZUdDbHk5Ykp4MlhYTkFfaHRmS3NTbEw5WnF6MDFPSWFqMXozbUgtZE9UdkRTS3NJRU1XWG93Yk5USGJuQWl1SEVuZXUzcGJzZ2RUWDkyRDVabU5TQWc3aHZhM1hQX25XUVhYdDIxREFrcnVrcmZkQkRORQ?oc=5",
+      "source": "NewsCord",
+      "published": "2026-11-29T05:21:53+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
       ]
     },
     {
@@ -38,22 +81,11 @@
       ]
     },
     {
-      "title": "Iranian Mine Attacks Disrupt Strait of Hormuz Shipping - cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVN2MXVZem9YSlRvSmsxbjA2ZTBuRHVHYnk2Yk9UcDJpTkVoYWFXZmx1WmhNQy1KS3REZTVDNEpOVmpYOGlvZWN2eWc4MlZXMzRIM09ESXdGWUNzWi1FdGFhVnZma3Z3amdma0hkcUhHZ1lNdWltbE9iamdzejlsRGtOcw?oc=5",
-      "source": "cwibc.co.id",
-      "published": "2026-11-26T18:27:00+00:00",
-      "score": 7.33,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
-    {
       "title": "Iran claims LNG carrier and tankers struck mines in Strait of Hormuz - safety4sea",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEJhTmlVYTZ4eDIxTklnRFc3aTZJM1NvQjk2VHBzaFd2OTgwMzZGRTA4WXFxQ3Q3TW5HRGlvd1ZzTVFjRlkwVWFDazVnWU1mLXRFd0QxUXhNaGl0cE5MX2cwM2ZKMDFJdzRJUHhnOU53MkJyQW5DR3V1RXJEQVVMSTA4QnFCcDl4dm0tT2FXYTVrWVZaMVFv?oc=5",
       "source": "safety4sea",
       "published": "2026-11-26T11:42:48+00:00",
-      "score": 6.99,
+      "score": 6.54,
       "tags": [
         "closure",
         "tension"
@@ -64,67 +96,37 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVhlT0tiT3lxMnBwNEFJZnBQeDEtX2dCRjloQTRWdmVqaEM1aDBUcU1VOTZJWVk3MFVpbkxyQU1acVZXcnMyWEkyMk0zclFUcmc1OEtlSGpaVlhSbDY5WW5xQmJfcEZWMmV1Sll3b2ZiQmg1Tkl0VEg2RUNrMXVfaFI2d2c?oc=5",
       "source": "Yahoo",
       "published": "2026-11-26T16:07:38+00:00",
-      "score": 6.41,
+      "score": 6.01,
       "tags": [
         "closure"
       ]
     },
     {
-      "title": "Tanker catches fire after hitting mine in Strait of Hormuz, Iranian army says - Operativ M\u0259lumat M\u0259rk\u0259zi",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd20td29fWU9PQmRFc19QRWFOcS1vQWN2U1Bodzg3LVZ3UG5OVWl0MHVDMS1xS0p5dEVFTHNmQ3MtYzM3aU5kT19ad2VkT0NPUTVJb3VtNGNXa1NqYnFaUWx6dFJZX194aThVdDcwUXAzUlhnaFIyZUNHdDdIMjdwOEp3ZWc3VGg5M1NEN1V6TkVkdE16a1ltM0ZkLUlwcXBzLUJ0VURRM0FBV0l0eEJZbUZ3?oc=5",
-      "source": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-      "published": "2026-11-28T23:21:22+00:00",
+      "title": "Iran says \u2018violating' oiler caught fire after hitting mines east of Hormuz Strait - The Hawk",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDRqanN4SmV3VnBBMGtfaWk5bFJiQThCUGhhU1NGZjlnQUp5alRwbjVzV3B5WXBpWUZEMWhxenNmZGtrTWZya0dZcWlFWnY3R0JGUjVDcC00aVVXTGctWXh5WDJ4VTZmbEFmV283TFNpU2pJZGJfeW91TGNjekNJak9lenBmaEtwcms1S0pjejJ6VVpZcnZNTV9fSFZrdFUxLVZEUHZqbWt6eXBzTHpINkhtUWUxWHJUenhDbVNKeS1NQ1U?oc=5",
+      "source": "The Hawk",
+      "published": "2026-11-29T11:23:32+00:00",
       "score": 6.0,
       "tags": [
         "closure"
       ]
     },
     {
-      "title": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iranian army - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUl5dVcxWUtKVVJHQlEtVmpqYzZEY2RoU3NHY0MzZGpQRUUxY2ltQmJNM0hBYWJ5WFl1U3l5ZmYzOVFVSEFuX29WQzdzUFdNTFlzc1RyUEM0cU0xY1dZckFBLXMxWV9PWW91dXFkWUNxdTBXdi0ydFI4U1p0S2Uyd3RMV3Y0RUdHa2JIclZ5NW0wRGFCLUZScDRLTDlGN1M2TnNPMzN3QzlGdTB2T2JPTXBtTU9VcnBQN0l6dg?oc=5",
+      "title": "Two tankers hit naval mines in Strait of Hormuz - A News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWV9fZmRLTGVlVG40ZlREZWNPaktxdlNkdzYwenU0Q3paOVJNWlp5OFNobktqOGU1UWxkZVdkR3JhaXA5UjBKTlZKdVFFTWNnQnFQX045algzOF9hX2Y5aGIwTzJfWEpSbmE2Y1l6NG1QeXhMRkRUaGdtbTFRZFNFZW5CZUlyTjBhdF82UC1Ea2RfZkU?oc=5",
+      "source": "A News",
+      "published": "2026-11-29T11:03:38+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran says 2 'violating\u2019 oil tankers hit sea mines, catch fire in Strait of Hormuz - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWkJxbkxoYlp0eDRJTXpFb0xCZ0s2dFZHY1hheWMzTS0yeldtLWl3YUxXakxJRVBFSWkwVlZ2Q3MyY1NkeVVOWVFZRkZLMk5vbjJxalpWYkFDdWcxUFNMMmZWVm94WVBLajdLQW5kV0hDZ3d3WDloT0FTYjNTY2pBQmI1V3hOWXFGVmZxZ08tT08yTWVBVHo0RjlEOGRUVktjUWJ5ZWYyWWUzVlFFb2FYd1Y3blpqVkRMbWlxRUNhcG0?oc=5",
       "source": "Anadolu Ajans\u0131",
-      "published": "2026-11-28T23:18:12+00:00",
+      "published": "2026-11-29T10:45:52+00:00",
       "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says two oil tankers hit naval mines in Strait of Hormuz, catch fire - Daijiworld",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yRTMtMmNJRy0zRHZLcC1RWG9GTmZWVXdpamNtUnJydi1mVVA4VFJiYXpad1dJSlZKOFZjdWk5ZmR5OE1kOE9tVjlMSnNPbmdiVVpQdHloRG9acl96WDBEcFA3N3U?oc=5",
-      "source": "Daijiworld",
-      "published": "2026-11-28T15:39:06+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran Says Two Tankers Caught Fire After Hitting Naval Mines Near the Strait of Hormuz - Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkenFuWlBXR0xIYTRjcWtvc1AySWkwSm8tRTFUOTV4VWZLVmNfUGd2SzdaTE9QVndsZ0l3WWVfWEZnVTRsVk9UQnNqQ01vZklvSWhxUHpGWDFLd3YteVZtMzFWa1hWY25waVRELXlZNUM2UmJ0RWlBcGpn?oc=5",
-      "source": "Latin Times",
-      "published": "2026-11-28T05:01:56+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Two oil tankers catch fire after hitting mines in Strait of Hormuz - \u5df4\u58eb\u7684\u5831",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYW1kLS1WWGNKRnR4YklMajdSWXN5b05TQW5ab21ZMEtSS3F5RnhEbmZ2dy16T0dkV1pXX3VxVjB2Vy1jNGVTWlhzVVhwdTJpakFQM0MtS1lxVXdtZGNjRG9MeDM2ekFMSVVWbXZZSmpkRTk3bm9rU1RucktRdS0tMWhxeGpuOW05VTBGWlhHR01WX1p5MnZXYllJWWdleHJ5Sm1vRVFJYi1TTmRSS1kwUFIyRDJtVEVuLXc?oc=5",
-      "source": "\u5df4\u58eb\u7684\u5831",
-      "published": "2026-11-28T03:39:00+00:00",
-      "score": 5.99,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran Guards Say Tanker Hits Mine Near Strait of Hormuz - ASHARQ AL-AWSAT English",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzNrQmNWcWpUMXpxZFdwcTBjUmFXQkVHWFdpYVhxT1ZSZkFFb0ctanlJQ0tEdWYwemtsbEZoZ2w1VHg4WS15V0NRTkl4dVI1VWQyVmVOdEl6RE4xZ29iZTMxUG42RmNHOWROUWNlakN5WEI2WTN6SXZjdS1WT21aZjdIeUhZQm82eWtyMGMyenR0QTdFYlJz?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published": "2026-11-27T17:37:30+00:00",
-      "score": 5.66,
       "tags": [
         "closure"
       ]
