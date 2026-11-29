@@ -1,19 +1,40 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 258.4,
-  "closure_signals": 22,
-  "articles_scanned": 219,
-  "updated": "2026-11-28T23:12:09.175031+00:00",
+  "tension_index": 288.6,
+  "closure_signals": 21,
+  "articles_scanned": 221,
+  "updated": "2026-11-29T03:51:46.312326+00:00",
   "headlines": [
+    {
+      "title": "Is the Strait of Hormuz closed? Iran says it stays shut until its terms are met - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTdnR3l2MnkwS0VnZHlIeWJrVFRIYzJ1N0t3OXFVNUItSXVXcW50YWViNnF5YmNXRzBYVTROdTR2ekZHUmpKUkN2X1c0RWZkbFNZd3p1ZUoxSThuZTBVTGFqZjFvaksxREJVTkFqeVF3bm4xb2FxeFF1YzRTU1ZhWGp5TEhRTmNSXzJvNFAxM1JrZGNTZXZtcWp4M3p1S1dYTW9tOHB0RGdrRzJVV18yMTNOYUc4RXdMUk5n?oc=5",
+      "source": "Nacionale",
+      "published": "2026-11-29T00:20:20+00:00",
+      "score": 10.0,
+      "tags": [
+        "closure"
+      ]
+    },
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-11-27T21:31:43+00:00",
-      "score": 9.91,
+      "score": 9.65,
       "tags": [
         "closure"
+      ]
+    },
+    {
+      "title": "Yet another oil tanker strikes mine in Strait of Hormuz - Mehr News Agency",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3Q3OVdtSWRGQWxGZEVsMHZUMXprZm41N0ZUOFZIZVFKRmFjcGRWQ19fc1ZGWGQtZzQ4d3ZPMjcwNlZyZHhnYkdZVUFIU3RIU0NYd2ttVjBoWDZsQmxVLUZrMlZ6M2RpQW1zZmRvSFNocUlSaGFOTUQ2WFNFb1JJa0RmM3paSURVR2RGajN5UGMxSDU4R3c?oc=5",
+      "source": "Mehr News Agency",
+      "published": "2026-11-29T03:41:00+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
       ]
     },
     {
@@ -21,7 +42,7 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVN2MXVZem9YSlRvSmsxbjA2ZTBuRHVHYnk2Yk9UcDJpTkVoYWFXZmx1WmhNQy1KS3REZTVDNEpOVmpYOGlvZWN2eWc4MlZXMzRIM09ESXdGWUNzWi1FdGFhVnZma3Z3amdma0hkcUhHZ1lNdWltbE9iamdzejlsRGtOcw?oc=5",
       "source": "cwibc.co.id",
       "published": "2026-11-26T18:27:00+00:00",
-      "score": 7.56,
+      "score": 7.33,
       "tags": [
         "closure",
         "tension"
@@ -32,7 +53,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEJhTmlVYTZ4eDIxTklnRFc3aTZJM1NvQjk2VHBzaFd2OTgwMzZGRTA4WXFxQ3Q3TW5HRGlvd1ZzTVFjRlkwVWFDazVnWU1mLXRFd0QxUXhNaGl0cE5MX2cwM2ZKMDFJdzRJUHhnOU53MkJyQW5DR3V1RXJEQVVMSTA4QnFCcDl4dm0tT2FXYTVrWVZaMVFv?oc=5",
       "source": "safety4sea",
       "published": "2026-11-26T11:42:48+00:00",
-      "score": 7.23,
+      "score": 6.99,
       "tags": [
         "closure",
         "tension"
@@ -43,27 +64,26 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVhlT0tiT3lxMnBwNEFJZnBQeDEtX2dCRjloQTRWdmVqaEM1aDBUcU1VOTZJWVk3MFVpbkxyQU1acVZXcnMyWEkyMk0zclFUcmc1OEtlSGpaVlhSbDY5WW5xQmJfcEZWMmV1Sll3b2ZiQmg1Tkl0VEg2RUNrMXVfaFI2d2c?oc=5",
       "source": "Yahoo",
       "published": "2026-11-26T16:07:38+00:00",
-      "score": 6.62,
+      "score": 6.41,
       "tags": [
         "closure"
       ]
     },
     {
-      "title": "IRGC says LNG tanker struck naval mine in Strait of Hormuz - Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kX25ETHFjZzFuaTN3SnJrLWpYckhEWk8xT1UxdUtlLUpCdTNaYS1JSEVkclNaOUVrczF1VWIzR3h2OG5rOGxIT1hsb0hraWVCcGc?oc=5",
-      "source": "Iran International",
-      "published": "2026-11-25T15:34:57+00:00",
-      "score": 6.22,
+      "title": "Tanker catches fire after hitting mine in Strait of Hormuz, Iranian army says - Operativ M\u0259lumat M\u0259rk\u0259zi",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd20td29fWU9PQmRFc19QRWFOcS1vQWN2U1Bodzg3LVZ3UG5OVWl0MHVDMS1xS0p5dEVFTHNmQ3MtYzM3aU5kT19ad2VkT0NPUTVJb3VtNGNXa1NqYnFaUWx6dFJZX194aThVdDcwUXAzUlhnaFIyZUNHdDdIMjdwOEp3ZWc3VGg5M1NEN1V6TkVkdE16a1ltM0ZkLUlwcXBzLUJ0VURRM0FBV0l0eEJZbUZ3?oc=5",
+      "source": "Operativ M\u0259lumat M\u0259rk\u0259zi",
+      "published": "2026-11-28T23:21:22+00:00",
+      "score": 6.0,
       "tags": [
-        "closure",
-        "tension"
+        "closure"
       ]
     },
     {
-      "title": "US Iran War Live Updates: Iran navy says oil tanker hit mine, caught fire near Strait of Hormuz - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMDk1Skl1SDI2NGhJWE1mTWtSNm9lQ1V1NHN4Zk14TkhBSWNJbUpVSTJGV1JpQVpha1pocDFvQXF5YjlSVHEzbnU3VVVkNWZkQ2ZRR081ajRIY0NGMTktR2kyVWhZNVRybHV3clowVnd2VEt2NFpGbW9PNFZHWU5lRDVWalZWcEVLa05fY1FXT095N1JWdW1hdTZ3RWk2Z1F0b0hfSXJZVGtOWTRLVkg4ZEk0Mms1TU5zdThkMExSa0thMTY1VnVuVnNaZUZhMkhNNTdGSzFUMUQ2T1RGMVNlT1BWUGNPU2tOUlY4U0JtQlU?oc=5",
-      "source": "The Indian Express",
-      "published": "2026-11-28T23:03:47+00:00",
+      "title": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iranian army - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUl5dVcxWUtKVVJHQlEtVmpqYzZEY2RoU3NHY0MzZGpQRUUxY2ltQmJNM0hBYWJ5WFl1U3l5ZmYzOVFVSEFuX29WQzdzUFdNTFlzc1RyUEM0cU0xY1dZckFBLXMxWV9PWW91dXFkWUNxdTBXdi0ydFI4U1p0S2Uyd3RMV3Y0RUdHa2JIclZ5NW0wRGFCLUZScDRLTDlGN1M2TnNPMzN3QzlGdTB2T2JPTXBtTU9VcnBQN0l6dg?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-11-28T23:18:12+00:00",
       "score": 6.0,
       "tags": [
         "closure"
@@ -94,37 +114,17 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYW1kLS1WWGNKRnR4YklMajdSWXN5b05TQW5ab21ZMEtSS3F5RnhEbmZ2dy16T0dkV1pXX3VxVjB2Vy1jNGVTWlhzVVhwdTJpakFQM0MtS1lxVXdtZGNjRG9MeDM2ekFMSVVWbXZZSmpkRTk3bm9rU1RucktRdS0tMWhxeGpuOW05VTBGWlhHR01WX1p5MnZXYllJWWdleHJ5Sm1vRVFJYi1TTmRSS1kwUFIyRDJtVEVuLXc?oc=5",
       "source": "\u5df4\u58eb\u7684\u5831",
       "published": "2026-11-28T03:39:00+00:00",
-      "score": 6.0,
+      "score": 5.99,
       "tags": [
         "closure"
       ]
     },
     {
-      "title": "Iran\u2019s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSk9NTlFNdnZKaTNNMG1Za3QxelVZVzdINElXWm1NLXFaT1I3b2w1eGhLOUYyUTA4Qy1BN2ZZM1RTQWJWSmdDRlY0OG9IeURFeElLUlhQYWlJd3ljbEg0SHpEUzlMXzdLbWF6bEJvWVVLbE5BLXVjWXFOeGFPRy1kNUMzVDZzaTdjUWhyWFhkR0RhZjFVVXRjLVB3dzkzNlUyR3BqTWcyYWVocXBNYW82TmJRQk1Tb195UzBhR2NSU0Y5Q1haUTRTbjYwODZ2WW5PcWxaY2FKQmwwYnpsUGgwMGpGWUV3VVQyb1E?oc=5",
-      "source": "NewsCord",
-      "published": "2026-11-27T17:28:04+00:00",
-      "score": 5.81,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran claims tanker hit mine in Strait of Hormuz - LiveNOW from FOX",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QRHg5cHFLVTAxWnY2WXd3R0REM1pjU2R3ZDFfU1phZnZ4dW9aNzU5ckFEQndQWUZDS2piVEhUQV9Ta2dpVW5SSHhHQUNJSl9aMWZBajlEMUFmUERNbDVGN0R2Y9IBaEFVX3lxTFBHRTN4LXdWYlF3ZUp1Yk1sNkdFZ1hwVVRHa3dzdFB6NmpNY2dOblFmeGNMaWlYLXBxeUstR1QyUFEwdXlfREhMS1JqUk15Q3ExNzZ0U3hpbnVOdnkwOWNaWnVSTVh2OGpi?oc=5",
-      "source": "LiveNOW from FOX",
-      "published": "2026-11-27T16:38:05+00:00",
-      "score": 5.78,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says oil tanker explodes after hitting naval mine in Strait of Hormuz - Middle East Monitor",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXgwZ1BDOFNBTGd3cUt4UldvTDZsVDhFRko4UURiMl82ZHN1WUktbXFpV3B5MUNKNFZ3THRYbHJJMzRMUkVPN1Z1UUNfeXotMHVNWjBaemlqQTAwZFhQcFMtRndKMjc3aXh2dUlYaTB4WUV4cVZIWDBVVS1CeGlBTEpKTk1NQ1ZwSXE0STNQOHBIS25hMTlQdW50OEhqNG1GV05fbHkwWFcyVzR2TzlvYnA0dzF4MWhvd0HSAb8BQVVfeXFMTTFZcUZ6SUdJdG91OHNuRVY5SUxocnFUR0NScVBGVFRXU2ZfNUhIVWs4cWUyWWhEUXl3ZmNLTG5iaEVqTWp1aWZSN3habGlHdEdDeXBJb2VzMGZJYVBBVmJXWkVLdW1PYUx5cmRVU2JySmJ1bkphcUp1SGFoejNxNUNsb1lZNFJ1c2RudERZcGVRMFdWcmRYQzNoLVVoMTVuS3VISkc3UE9kUnJNc1BULUNuX2VzZEIwQXNGYk85cWc?oc=5",
-      "source": "Middle East Monitor",
-      "published": "2026-11-27T14:15:00+00:00",
-      "score": 5.7,
+      "title": "Iran Guards Say Tanker Hits Mine Near Strait of Hormuz - ASHARQ AL-AWSAT English",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzNrQmNWcWpUMXpxZFdwcTBjUmFXQkVHWFdpYVhxT1ZSZkFFb0ctanlJQ0tEdWYwemtsbEZoZ2w1VHg4WS15V0NRTkl4dVI1VWQyVmVOdEl6RE4xZ29iZTMxUG42RmNHOWROUWNlakN5WEI2WTN6SXZjdS1WT21aZjdIeUhZQm82eWtyMGMyenR0QTdFYlJz?oc=5",
+      "source": "ASHARQ AL-AWSAT English",
+      "published": "2026-11-27T17:37:30+00:00",
+      "score": 5.66,
       "tags": [
         "closure"
       ]
