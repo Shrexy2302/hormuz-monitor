@@ -1,10 +1,10 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 318.4,
-  "closure_signals": 32,
-  "articles_scanned": 211,
-  "updated": "2026-11-29T12:50:59.829481+00:00",
+  "tension_index": 360.2,
+  "closure_signals": 30,
+  "articles_scanned": 253,
+  "updated": "2026-11-29T21:04:36.740947+00:00",
   "headlines": [
     {
       "title": "Iran will keep Strait of Hormuz closed until conditions met - NewsBytes",
@@ -22,16 +22,6 @@
       "source": "Nacionale",
       "published": "2026-11-29T00:20:00+00:00",
       "score": 10.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
-      "source": "EnergyNow.com",
-      "published": "2026-11-27T21:31:43+00:00",
-      "score": 9.15,
       "tags": [
         "closure"
       ]
@@ -81,31 +71,52 @@
       ]
     },
     {
-      "title": "Iran claims LNG carrier and tankers struck mines in Strait of Hormuz - safety4sea",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEJhTmlVYTZ4eDIxTklnRFc3aTZJM1NvQjk2VHBzaFd2OTgwMzZGRTA4WXFxQ3Q3TW5HRGlvd1ZzTVFjRlkwVWFDazVnWU1mLXRFd0QxUXhNaGl0cE5MX2cwM2ZKMDFJdzRJUHhnOU53MkJyQW5DR3V1RXJEQVVMSTA4QnFCcDl4dm0tT2FXYTVrWVZaMVFv?oc=5",
-      "source": "safety4sea",
-      "published": "2026-11-26T11:42:48+00:00",
-      "score": 6.54,
+      "title": "Iranian Mine Attacks Disrupt Strait of Hormuz Shipping - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVN2MXVZem9YSlRvSmsxbjA2ZTBuRHVHYnk2Yk9UcDJpTkVoYWFXZmx1WmhNQy1KS3REZTVDNEpOVmpYOGlvZWN2eWc4MlZXMzRIM09ESXdGWUNzWi1FdGFhVnZma3Z3amdma0hkcUhHZ1lNdWltbE9iamdzejlsRGtOcw?oc=5",
+      "source": "cwibc.co.id",
+      "published": "2026-11-26T18:27:00+00:00",
+      "score": 6.47,
       "tags": [
         "closure",
         "tension"
       ]
     },
     {
-      "title": "Tanker hit in Strait of Hormuz as Iran moves to close strait further | NewsNation Live - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVhlT0tiT3lxMnBwNEFJZnBQeDEtX2dCRjloQTRWdmVqaEM1aDBUcU1VOTZJWVk3MFVpbkxyQU1acVZXcnMyWEkyMk0zclFUcmc1OEtlSGpaVlhSbDY5WW5xQmJfcEZWMmV1Sll3b2ZiQmg1Tkl0VEg2RUNrMXVfaFI2d2c?oc=5",
-      "source": "Yahoo",
-      "published": "2026-11-26T16:07:38+00:00",
-      "score": 6.01,
+      "title": "Iran claims LNG carrier and tankers struck mines in Strait of Hormuz - safety4sea",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEJhTmlVYTZ4eDIxTklnRFc3aTZJM1NvQjk2VHBzaFd2OTgwMzZGRTA4WXFxQ3Q3TW5HRGlvd1ZzTVFjRlkwVWFDazVnWU1mLXRFd0QxUXhNaGl0cE5MX2cwM2ZKMDFJdzRJUHhnOU53MkJyQW5DR3V1RXJEQVVMSTA4QnFCcDl4dm0tT2FXYTVrWVZaMVFv?oc=5",
+      "source": "safety4sea",
+      "published": "2026-11-26T11:42:48+00:00",
+      "score": 6.13,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "Two tankers catch fire after hitting mines in Strait of Hormuz, Iran says - Latest news from Azerbaijan",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZERNNTRwMXRuZVd4Y01aNEhVcmtRMzRfY2UwVXFpT2RTYXJlREdfVUVUUGY5djJTbDJRZnp0Yi11SW92OXVwcTBOMTRqWHFVWC1oWENzUUhYeHlsUHpxUGFCT3o5bF9teVhRdEU3RHBHZWN2c05WdUlJRWhzOEpUcjM4TVlhbzRET19FanBrRjJBeGRDcHp0Zg?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "published": "2026-11-29T12:48:22+00:00",
+      "score": 6.0,
       "tags": [
         "closure"
       ]
     },
     {
-      "title": "Iran says \u2018violating' oiler caught fire after hitting mines east of Hormuz Strait - The Hawk",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDRqanN4SmV3VnBBMGtfaWk5bFJiQThCUGhhU1NGZjlnQUp5alRwbjVzV3B5WXBpWUZEMWhxenNmZGtrTWZya0dZcWlFWnY3R0JGUjVDcC00aVVXTGctWXh5WDJ4VTZmbEFmV283TFNpU2pJZGJfeW91TGNjekNJak9lenBmaEtwcms1S0pjejJ6VVpZcnZNTV9fSFZrdFUxLVZEUHZqbWt6eXBzTHpINkhtUWUxWHJUenhDbVNKeS1NQ1U?oc=5",
-      "source": "The Hawk",
-      "published": "2026-11-29T11:23:32+00:00",
+      "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-29T12:30:35+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran says two tankers hit mines in the Strait of Hormuz \u2014 Korea Herald - UA.NEWS",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEZ2YWRFYlNwb2p3RE80enBTTWlwVGpicFNPbHJLMDMwcHN6eGgzZnhVZmttT0NRckE3QmZxc2tQenFqUlhPQXBWbmFvZlNQdEFKejRLdVg3REFxaVdQT3V0YVpNdE5GUlloOUZKOHhUNW8yaXFrTG4zeGxRTDVOcmFJS2t4V2lSUHoyQ1hPWUxTSFhLTFoxYW9UU2lyVEgxMEhXQ05FWmRzaF96bXh0S2ZzY2M?oc=5",
+      "source": "UA.NEWS",
+      "published": "2026-11-29T11:54:41+00:00",
       "score": 6.0,
       "tags": [
         "closure"
@@ -120,20 +131,10 @@
       "tags": [
         "closure"
       ]
-    },
-    {
-      "title": "Iran says 2 'violating\u2019 oil tankers hit sea mines, catch fire in Strait of Hormuz - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWkJxbkxoYlp0eDRJTXpFb0xCZ0s2dFZHY1hheWMzTS0yeldtLWl3YUxXakxJRVBFSWkwVlZ2Q3MyY1NkeVVOWVFZRkZLMk5vbjJxalpWYkFDdWcxUFNMMmZWVm94WVBLajdLQW5kV0hDZ3d3WDloT0FTYjNTY2pBQmI1V3hOWXFGVmZxZ08tT08yTWVBVHo0RjlEOGRUVktjUWJ5ZWYyWWUzVlFFb2FYd1Y3blpqVkRMbWlxRUNhcG0?oc=5",
-      "source": "Anadolu Ajans\u0131",
-      "published": "2026-11-29T10:45:52+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
     }
   ],
   "brent": {
     "price": 90.84,
-    "change_pct": 0.22
+    "change_pct": 0.0
   }
 }
