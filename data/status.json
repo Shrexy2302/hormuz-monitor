@@ -1,17 +1,39 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 569.3,
-  "closure_signals": 57,
-  "articles_scanned": 254,
-  "updated": "2026-12-01T03:25:37.201034+00:00",
+  "tension_index": 536.7,
+  "closure_signals": 52,
+  "articles_scanned": 246,
+  "updated": "2026-12-01T21:44:04.107920+00:00",
   "headlines": [
     {
-      "title": "U.S. forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz - Florida\u2019s Voice",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU1BNT05lWFdka2hETlhPc19VQzhyUTJOUFhSWldmVm5zVnZ3QlNCZ0l4YzJuQ0xUVFdPOTUzWjF1dEJNeUhjVGlZVU5KaURUT05zbXpNM2JVYU1ud0p4T0tIcE83SVJSa1FMaVo1WGNlbzViU0RQT0x2X3hBN2RYRWs0LTNieU5mMVJxeXpQakJzQlZ0NU1jOTVnVk9uWF9RZ2diOW1NQmE?oc=5",
-      "source": "Florida\u2019s Voice",
-      "published": "2026-11-30T18:08:00+00:00",
+      "title": "Iran claims three oil tankers struck mines near Strait of Hormuz - upi",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenFCcHphVG1SRTVTZmkwZXlnSVFWWEh2U2o3NDQ5RjFmVjBRSE0za0hiUlBJakN5aTlzazBMR3UwY2xmSC02RjQwdTdiUTZ1VUFQU0lMYWt6UE1kV3ZlUUNJaFFQek50VUdJV19DNUg3VE5abTBMNTdYSUZYMEI3THE4VFRpbnE5TzNrM1BwcXdYWFc4V2hyNER5YVlFMl8tLWE3StIBqgFBVV95cUxNUHpUc2p0Yi1kNnhjOFRsMTRiTXUxU0xnalBEd2dXN1hMdlFlREV1MjZmSG9oRkhTOHN2N0FCYlVVZmlENi13WXdtNy1lZndNd3F3dEJQQVV6ZWRYU04ya3pJNHlBNjF4aTFRV0F3c0hlQ0d4dGRXNmJ0NDQ1RDVtS2p0SnZxejlMdExLNXk3RTNIdy1LTmlXOXhtejFHTzhxbElHQmctLUhSUQ?oc=5",
+      "source": "upi",
+      "published": "2026-12-01T20:28:02+00:00",
       "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "Iran: Another tanker strikes sea mine in Hormuz strait - Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd1VDR2ppSnE3S1pIM3Zvbi1tRFRMNHBvdVFvTUQzN2RlZGU1MTBLWURoLTE1bEowSDNnTTRKeG5SS1kyWjF4c0dqLUZjRlIxYTRLNXEwNEFSSFZqaldidVBDejZ5WFliRlloa1VPc3U1blk5QUJfUTBkUFlyZk1WazhrNzFMTFBOVkdRLThKZmZQX3lRNUh1OGNBQlhMVEIw?oc=5",
+      "source": "Breakingthenews.net",
+      "published": "2026-12-01T11:04:00+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "US forces destroy Iranian drone boat attempting to lay sea mines in Strait of Hormuz - Stars and Stripes",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSnV5RWtDd3p2TWVLdGlFSllLZDlMbnV5dEFLUmgwdUZYSlhBYjNsN2xIdGl6RElvMFc4X2lkQ0RjZkRveHNDa0xMM0wzNmtBWTVxR0VXVmVkRDloU2dORllvQTQxcGVpNUlZcXlZMDZkQWUxUXIycldaVTJqT1ZBbDZWWW9RVDVSemFESzF1MGZFTkV4NUhwYkJmS1AtZ290QWNTR0Q3YnRSU0RSY3FCb2hmeEppUQ?oc=5",
+      "source": "Stars and Stripes",
+      "published": "2026-11-30T19:03:12+00:00",
+      "score": 8.87,
       "tags": [
         "closure",
         "tension"
@@ -22,18 +44,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVlN05CTTkzdUs3dVBXZTJRSE5XaUVsZTBVRnNzMHZfdEFZTnJ0clJ3TXlnRjBnMHA3WDI1d1RGYnhKSkRvUjdYTVNNM2lZSnN0NkZuVTBZN2xqZ0VOUGlUMGVQd05hVlNpYUhmVHBUVjJ4RzRyS3FqUDhDYjhGVFU4S29XbVBMa3ZlaDI3c0tfZy1zeUtvN9IBngFBVV95cUxQZ1RQN2l4M1VRY2h1bVItamRjLU5Fd0ZSS1BFU09lUk04Tk9Sb05BZl9leFZ6b1N0SWhoaG5wYlZEZkkyTC1DN05Pc3VQOHlxZk1pbm9fckl4Z0JEbkFrcnlGb1hBTHZaRkMyUUZMZWF4cDhobkdvY2JDQ1hLXzFBbFg4WDhyT3RiZ2ZfbEswZms0VjRxWEpXN3N4aWZBQQ?oc=5",
       "source": "The Hill",
       "published": "2026-11-30T17:49:00+00:00",
-      "score": 9.0,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
-    {
-      "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz - gCaptain",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRklHNGQyLVQ1cHJZSE9KeFBxeGZUZVoxSzUxTHI5ZUR5UlZ1aXhQb0YxcnBuWlcydDNScEVnZUk3Q0dBZG1TNDZzLWM3NWJ4aERGczRDYVRPd1dRT1l6U2NBX1BROGluWTB5Tmx3Y0dmWnZhem9kQzdHX2NwZnJzMWR6RG5CLWh5STFsdVdzYw?oc=5",
-      "source": "gCaptain",
-      "published": "2026-11-30T16:42:32+00:00",
-      "score": 9.0,
+      "score": 8.8,
       "tags": [
         "closure",
         "tension"
@@ -44,7 +55,7 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDFrYWNoUXZMSDFnTkdQem9pcVM3WE5MOGQ0U19OQkMwYW5JR2NUMmxYdm9KRXotVDEwcm1MY0FHWUJJSXMtaVNjVWdZNnFiZTNFS2VtMW1NclhjMjdrS2FRQ05TcFktaG42UktVT1l1bWhRNm1yVmNqbVhhUEp2RWZWbGk3dzFoQ1VDaEtuYjRJbkRxT1NGa0V6RG1GTTF2U3NkOFZ3?oc=5",
       "source": "The Maritime Executive",
       "published": "2026-11-30T15:50:25+00:00",
-      "score": 9.0,
+      "score": 8.71,
       "tags": [
         "closure",
         "tension"
@@ -55,29 +66,18 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUlrd1dNazNZNUt2WlZqXzJna05mdTBDVFdCX3ZrUExLTkQ5d0ZLeS1GeDdSWlZ6ay1KZnRiLUp2SmM3LUVKWXhwX3YxQTBIYVhWVWd1RjdxSGRXVGwyZHVsWkRZeEV0VkVsYXNsdXlJR0pxTGNJUl9vS0RjOGVNaEhYYXpNVWdZbkxDZklsZ3V5X0k1cEhiMEVKay1POGtUSmktUjlUR3Y3ejA?oc=5",
       "source": "Business Insider",
       "published": "2026-11-30T15:10:00+00:00",
-      "score": 9.0,
+      "score": 8.67,
       "tags": [
         "closure",
         "tension"
       ]
     },
     {
-      "title": "Iranian sea drone tries to lay mines in Strait of Hormuz; US takes it out - Baltimore Sun",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkRaVHZWWjhlXzNDT2sxNF90VjFWMlpURkVjdldQaDBGZHltV0NSbUFfd19LLWF5R2oySFhuaGVrbWRIWmNFSnBaVnFzQUUwcThWSzI5MVF3Q1dDdmtjdHhIYVRUbERsVm1rRUVsV3hTb0R0eS00Q2plRzFteFlZdTdNaVFVc1poUWJuNWFfUlNIa2dYcV9IRkNyZHg2d0NzY3dOc2hLTXlGVnhuVC1QNUhERQ?oc=5",
-      "source": "Baltimore Sun",
-      "published": "2026-11-30T15:03:51+00:00",
-      "score": 9.0,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
-    {
-      "title": "US Aircraft Destroys Iranian Sea Drone Attempting To Lay Mines In Strait Of Hormuz - Marine Insight",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDJlQ1RCbXRDRUUyV0tIT1NLeTk0eVdHck1lV3VGdGliNjBFMENoSzF3TXJlUzFISWVUUWpDUHppdFh5dHZfNE9tdFExUUN1eklZVExKZ09RTmxwTFBQQjNZQURJWUtuMWh0Wko2UGFfNkdiLUE3REM4aTlYZmlWVTFVSlhRN2RjSGc?oc=5",
-      "source": "Marine Insight",
-      "published": "2026-11-30T11:37:41+00:00",
-      "score": 9.0,
+      "title": "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU3BLa2hfX2M4TmJPZmtUcWVneHBOdHlPVFdWN1JMX3RMN1M2T3RDbGhJUUM2aW9NcjNBak9xMEVXVXhMMDZKU3dhTTE0eWZVbGFYRG85VThFQ01tZ25BbmlZQjlGYUpvbWhGbUM5cS1KazBaU21PNlB5QXNjcmRiaDlDZjRfZEpVNTZSM3cyM0dNejVDbzBCZ3pVbEtqaE5xa1dubnFvcWxaUkw2QlVEM08yX3NjRUVrYnVMeVFHNWlYc0UyVzlmZQ?oc=5",
+      "source": "\u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+      "published": "2026-11-30T13:59:53+00:00",
+      "score": 8.61,
       "tags": [
         "closure",
         "tension"
@@ -88,7 +88,7 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UQ2ZVc3k1RWxQVlRlbnhHZHVWY3U2UlpZdldXS1c3dGtrWUpRQVB0c09UY0Z0N1B0REN2RDNWN2F4RTloNG4wckE5YVMwTlpJdlRmUnk3Wk9scnFMT2VmbmVtcFZUVjN1bThjNEliZXc?oc=5",
       "source": "https://houseofsaud.com/",
       "published": "2026-11-30T10:06:35+00:00",
-      "score": 9.0,
+      "score": 8.42,
       "tags": [
         "closure",
         "tension"
@@ -99,18 +99,7 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45N0hOeGtmVjdGSldIOXZUdlh2X3hpWExoWGZWeTRILThGWW8wc2ZhYTB5MzFpcjRvVVZ1U2k4M2FlMlFLanh1NmxyT0VuaXpidW55eDdEQkZnenRoUDRfb0w4cDJFUmZCNmIwMEpn?oc=5",
       "source": "NPR",
       "published": "2026-11-30T09:37:04+00:00",
-      "score": 9.0,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
-    {
-      "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMG80cE85N1JYWHVhMlJVOGZnZTZhaG1ZZ2FzVGtvM0RpeW5qOVladWhMLTMtZWR6TDRnejk1dFNQd2ZwT0RpMW80US1MOExUWGFScWtid1VHemxvQ3ZmVkdKeHh2MlhVNmtJRVlnV3lmUGtBYkVxajJydHhuZ2hROGw3YTk1SWN6QWFyd3pWa3FZMVhIaUdFakhXWk9IQ2lDRXNhRVpPX05MYVQxZUlOeERKX3FQTUp2YVE1MW1QWHVzc3JseEh4dEZ0SEg?oc=5",
-      "source": "New York Post",
-      "published": "2026-11-30T09:19:00+00:00",
-      "score": 9.0,
+      "score": 8.39,
       "tags": [
         "closure",
         "tension"
@@ -121,7 +110,18 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHMxUlQ5U2V4R1lST2otSGl3Q0JfeXk1SjFZMHZ4b3BEOWQ5Tk03SFhjSlJBRHEtSC1hZFZUblRMMWJWMkdMZUxwNDhTZzgyZlh5NlY2MFBRY1dvVGJjVEgwYm15NWtsenM2a05WY2p3MXZkaDJ3YllXSXgwbXlEQ2FrOEZvM3ZkN05vVUZUUkxDUEc5NlNMVV9RRzQ3dkMweFF6ZUdNX1JVMFp2d2NwSjRoQllHNk5oNmNOQ3VxXzRnS1U?oc=5",
       "source": "The Express Tribune",
       "published": "2026-11-30T09:00:00+00:00",
-      "score": 9.0,
+      "score": 8.36,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "US destroys Iranian mine-laying drone in Strait of Hormuz - Cleveland Jewish News",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV3EzNXZobnBpNjlraWZRM2FpSlo5VXFyWHRrUWQ2aWdqeVpqNHVTcDdCaVpkTUlKYUVtQks1MXhEYTJOaEpTU1FwNGw2c2k3a3JkRk9fMlo4SjZRQUFMTlRaeXpudUZ6LTB2QkQ2cEVBYWREQkZBRkM0VDlVd2UtcU5VUDRQRmJtOGR1REw4VVpMODUzQXM2Z21wY1ZRNXc1dlZ5S1YzSm5mQ280UWZhT2FRRDk4NVluVmkteEs5bkFhUG9IcnNJbTc1QjJ5dmJqMllWWmM0NFZxLWNqS0ZrZHc2UWRZclUya25lcnhNd2rSAfYBQVVfeXFMTy1sREg5RVRpREVlN2pNWUhnZ0YwYWNTT29PNFNkVnVzZEtuREhpdHhIRWVuV2pjdWttbmwwc0tBbUVQU0xscVpGWV9MNS1GUnFCbzVCYUw5TWs1RjlrZVloVVJ3RXpoNExzUUwzbURpblI5N2xkNnphV3gyLWlFNnZoRXFCVFc2N212cTBWNEVINmdDanlFRnNEbDM5V0tZVHRZMk1ZSG9NMzQ1T1JRcVZDNUVwR25MX1NUXy1laTV6d1dBLUF5S3RkQlFudnpoNEJpQVdxdzBnVnI5QkZYNWtIdG5QYzdJaXAzTW5OZjhOVk1BRGt3?oc=5",
+      "source": "Cleveland Jewish News",
+      "published": "2026-11-30T08:05:00+00:00",
+      "score": 8.32,
       "tags": [
         "closure",
         "tension"
@@ -129,10 +129,10 @@
     },
     {
       "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlhNazFVb1hIcFVyaXdEVGo4WlZkSjNnYzZXbUtmNE9Rd2ZGdzdyTHVjSFhVcE1ZcEowdlI2TUFMaGZhMWJPcFdSdUItZFJ3Z0x5bkgtbmcwOEVEUWRSZFotUUtXVTNZVzl0a2Q4Vl8zNnRLVl94OGJwcnZZbkpYVVdfRU1Pa2ttM1lWMGlSZmV0S1Jub1p4c0VvbXlfYlA1OE44dGZHMmZRYU9qUVZyZmg3QXHSAboBQVVfeXFMUEN2bkV0WXh4Z1ZpRG5qX1RTeHQ1TEdEd25tcXZOanRqZ3JjUy01S3ZZNmMwa3FzZk1QYzJlVERlM0RXZXdzM0Z6ekFZTnZIVEkyV2o5X29naEpVbE5tZ08ySzNCZEJlQldnZmdqRk1HMTk1WHZId3RFX1lWRXNKcmJDZ1hwQzZSNERkQkZPb1hWVnZyS3k2Y2JMUnN5UElmZmdHa2dtSDhuZXVRck5oSG9vMENfSjdyS2pB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlhNazFVb1hIcFVyaXdEVGo4WlZkSjNnYzZXbUtmNE9Rd2ZGdzdyTHVjSFhVcE1ZcEowdlI2TUFMaGZhMWJPcFdSdUItZFJ3Z0x5bkgtbmcwOEVEUWRSZFotUUtXVTNZVzl0a2Q4Vl8zNnRLVl94OGJwcnZZbkpYVVdfRU1Pa2ttM1lWMGlSZmV0S1Jub1p4c0VvbXlfYlA1OE44dGZHMmZRYU9qUVZyZmg3QXE?oc=5",
       "source": "Fox News",
       "published": "2026-11-30T07:50:08+00:00",
-      "score": 9.0,
+      "score": 8.31,
       "tags": [
         "closure",
         "tension"
@@ -140,7 +140,7 @@
     }
   ],
   "brent": {
-    "price": 88.61,
-    "change_pct": 0.74
+    "price": 91.9,
+    "change_pct": 4.48
   }
 }
