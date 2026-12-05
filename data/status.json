@@ -1,28 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 348.6,
-  "closure_signals": 17,
-  "articles_scanned": 244,
-  "updated": "2026-12-05T09:37:57.377480+00:00",
+  "tension_index": 323.7,
+  "closure_signals": 12,
+  "articles_scanned": 242,
+  "updated": "2026-12-05T18:33:24.649328+00:00",
   "headlines": [
-    {
-      "title": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - The National Desk",
-      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPeTJaTjVnMk16MlJJLVdvS3VINnl6TnphMXBxSnJkQlR6bEZVSHJVLVp4Tm1QRkZoWi1VZ2xCYmhlRFNsajNJdENOcHp4UmhWSVNPdTBZVVEtYUpuTFZRSjVxWjg1WWJOMXd0SGRHN3BsOGZrQlpMVlhRYjRjUE0xb0l1OGNiX05KR0c1eFJPd1lFa2VocjRsY2FVVWxWZXl4a0NjTWR4dDdpQTVSS281MDV1UDVfalcxNkpJTVYtUU5HNklUWFhZb19NT0V3cS15b05XOW9UQUhYREE4UVNDRWVGaTdrc0pKUjBZa3pQcHBUOHpGLXlWcnAtQzM1YTI2Y2JkdDRuVG53N1FjQjgzb2JXR3ZBSnJPVlpwakNWcGpHVDBEbU5OdVJqXzRwNkc3a09vMFA4djBLSGJXVks2QU5lZDhZc1FWa1NtWWVVY1hHSDNVYVFNTC1HaHViTjhPVy1rZExGTkJpS1F0RVYwelVR?oc=5",
-      "source": "The National Desk",
-      "published": "2026-12-04T18:38:05+00:00",
-      "score": 9.0,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
     {
       "title": "Iran claims tankers struck naval mines in Strait of Hormuz - safety4sea",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVNsZlhKSnJmMUZDYXRUNThjTy1CM3NqclZsSFF0OElOQmFMeUhUV1AxUWxTZWt2ZkVHODJTM2tDQllBLVd0SzRtUkFzM1gwcS1DQVYzYXpsY2hXaXNWYy03V2JXT244ZXQ3eHhzdGZ4UlBtVnU4QUFLYm5rUHpEVGxISU5PTmF3UEE?oc=5",
       "source": "safety4sea",
       "published": "2026-12-04T12:33:39+00:00",
-      "score": 9.0,
+      "score": 8.7,
       "tags": [
         "closure",
         "tension"
@@ -33,7 +22,7 @@
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTnBoN1oyS2RCSFVGVDlkQ3dFTjQ3N1NDckZpM1lsVXc3Q1VXdERycHJSZi1BU2JFNHhXRDJjRlFnT2Y2QmY3ME8zal82cEh4WG5CRVpnTG1WaUpKWWhkVXlDM0N3TnBCWFVHQW1IeWp2MTJLS1pkRnRObHhvdVUteDRlMl9BQlUtWnNXemM1VkJYTEp3eFZWZnVCM0lBMVh0N3phMjRqYTZxVmZxSmlYT2hSZll3WWpNeURWWWFCZUpMY2JuZU9Wdl85VGhSVUtSTGpfVmZkbi1palF1eWl1bV9uTkktMzhzTExmNVJVRDNZNEMtRUFtUkhPemZacWI0UlhKQXpkWlBWUQ?oc=5",
       "source": "Bozeman Daily Chronicle",
       "published": "2026-12-04T10:49:08+00:00",
-      "score": 9.0,
+      "score": 8.61,
       "tags": [
         "closure",
         "tension"
@@ -44,10 +33,20 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEFJMmZ0TjZLRkNSWnhnS1FIN1hwQjBsTXdkR2xIM1JFVENFUGlZV24yeVQyYWhWdzl4X3VkZGY0aHdVYW5kdXluemZYX1Q3aFJHSG5RS2VlUTRLMUU1ZkZVMjBOT2FpY29zMjlBcURUZEhpb24zQklkTExwVmxWU1RPQUx1dTVyRVhsTGxIaHpEdkNmaklZU1NOZ3ZiOWVkZnhuZU8wSQ?oc=5",
       "source": "Around Prague",
       "published": "2026-12-03T23:11:52+00:00",
-      "score": 8.48,
+      "score": 8.03,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "Closure of the Strait of Hormuz costs Qatar BILLIONS of dollars - TodayPress.tv",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1RfM0xGYnU3WHhSSXZBS3FYYU5TUDJfX2JHWEFDWG1EX1hkckhZb1lZX3E3S2MyZXZQZmpDQzh1c2NkQnBja0huNEtoMGJhR1owdFdZVW5PNmRzV2g3c2NvYnk5M0ZwVXk5V2Jla3JwWlo2SlY0Skx5YmF5S2JPR1BUcHFGWHlxREJFSmhsb1M4YlFmcHp4WFVB?oc=5",
+      "source": "TodayPress.tv",
+      "published": "2026-12-05T15:06:00+00:00",
+      "score": 8.0,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -55,7 +54,7 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1lQTG9IWjM0eU42ODhmaW5iejRtVXpPUGZFRW0wc3BzV0dTR1k2ckV3MzRoNEtrSGVJR1JFWTNNOTdWeWZ6Y2tGemZ2OEp3MHRqUXVnWldqdnl0XzFoc1hrTlFyVUpDSmxOXzRMZVdLY1Y1VzJlSWdheVlpOF9sM1hyM3MydDZrQXdrVmNrbnpldjd6T1E?oc=5",
       "source": "DD News",
       "published": "2026-12-04T08:44:29+00:00",
-      "score": 7.96,
+      "score": 7.56,
       "tags": [
         "closure"
       ]
@@ -65,17 +64,7 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-02T09:17:05+00:00",
-      "score": 7.31,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran's Revolutionary Guards: 3 Oil Tankers Hit Naval Mines in Strait of Hormuz - ASHARQ AL-AWSAT English",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkQzVFVBQS0tR1VlZC1MakcwWnFHS2IyamxRVWlNSzdyczRGbW9aSjlIcnpSdEkyd0dGSmdNVTBPVmJJV3BBSmZka2l2MFdjZWg4enpjUUx0cjRPT2EtUW5SblExQldxZG9PT05relJPcmg4Q3ZReTE1UWpLUURoUkE0WGt5dHQ1SVQ1SklMNjZYX1ZBVGxhSkYwN09YTEl5ZVdCT2FGM08yN1ZWSXFRUw?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published": "2026-12-04T18:50:37+00:00",
-      "score": 6.0,
+      "score": 6.82,
       "tags": [
         "closure"
       ]
@@ -85,7 +74,7 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ1dhbEpZaThPa3V1UHhPcUhzQzlVRU90TUNwcHpBVF9MazNyam12dkRGeE42M0tOV0JVZWNMY1Y5bkR4NG91cU9oVEY3Y3Y2cGNQYkNwY2d5WE9vcmRhSXQ3Z1N5dllNeXdQWlBuTFNTV1lBeHFXRFg2VTVmOHpfRkNQOVU5eHdGZ0pfcFFjWUFucVFydUhVRGZuMGNQUF9yOUFzZml2ZVhadTk3THBHaVF2NV9fWnBLRVZNbFQzMU9ldXktLThGSmpJVDRTbk5oZ0FXX0gtUXp3c25PMExCb093cEhjbDdzRmc?oc=5",
       "source": "NewsCord",
       "published": "2026-12-04T17:42:24+00:00",
-      "score": 6.0,
+      "score": 5.97,
       "tags": [
         "closure"
       ]
@@ -95,7 +84,7 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "published": "2026-12-04T11:34:59+00:00",
-      "score": 6.0,
+      "score": 5.77,
       "tags": [
         "closure"
       ]
@@ -105,7 +94,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1B1Mzl4T2syZGF1b0dRT25QNE5HOWJrUVpvYkxpRnVOa3IwX1FzcVJnQzBVX3hPQlpCbTRlVlJSWjJHY3VPelBmRlRoT2tlWFk0X0hSc0tOR3lRdzgyVGRQVEkteTd4VTlPa2lNbVZFZndzMXJ3YzFuRzQ5N1J0RWZLSzRBeGZiZU1qcFRzYkNuM1ItaG1iSVFzcExZYVRGOFVLMEhISnR4cmduNTBGZE9SRlV4UG01cTNLS2hoeTZXdw?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-04T09:47:17+00:00",
-      "score": 6.0,
+      "score": 5.71,
       "tags": [
         "closure"
       ]
@@ -115,7 +104,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUNYM3VlbGtNMy1JQlpld3VCbnpnSC0yQUZSMmNzaUh2b0dfN2pPd1JKMzhGWVIweXd6Y1ozNmY5Nm1XZHdfVzhKbXRNTEpnVUhuc01YT2pnUy1XSjctX0U0U3JtenhId0RwRy1wTFRYZDJlb29lcG5XQ0JDR0pDT1pfQjVKLXlBWWJzejBuNXlLX3k2dnJUMmJ1UDBTbm1rcG9OclAzckxYUQ?oc=5",
       "source": "gCaptain",
       "published": "2026-12-04T09:40:35+00:00",
-      "score": 6.0,
+      "score": 5.7,
       "tags": [
         "closure"
       ]
@@ -125,7 +114,17 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5",
       "source": "CBS News",
       "published": "2026-12-04T00:17:00+00:00",
-      "score": 5.69,
+      "score": 5.39,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran's Revolutionary Guards Say Tanker Hit Sea Mine in Strait of Hormuz - ASHARQ AL-AWSAT English",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdzNzUWpkLWJoZUV1UTRfUDNrekxGVUZwZEJIX01MSklybUY3Q0FDSi1ISEpDN2lNSnBNM3UzYlBDa3h2d2pBN2xQampEb21Md0JoaEVycmJyT2tKdS11Q3JrR3JzcmY0Qk0tQmZpY0FyOFVFcEY3VGJjLUpNbWZGTVYtTHJLVFpFVFV6VGo4R0ZJVThmb1Z6T3AxZEcxV3JNY3c1WFJub3Q?oc=5",
+      "source": "ASHARQ AL-AWSAT English",
+      "published": "2026-12-03T21:00:56+00:00",
+      "score": 5.28,
       "tags": [
         "closure"
       ]
