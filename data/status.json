@@ -1,17 +1,38 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 248.2,
-  "closure_signals": 15,
-  "articles_scanned": 242,
-  "updated": "2026-12-07T04:28:34.243076+00:00",
+  "tension_index": 242.8,
+  "closure_signals": 19,
+  "articles_scanned": 252,
+  "updated": "2026-12-07T15:59:41.484517+00:00",
   "headlines": [
+    {
+      "title": "The Strait of Hormuz Has Been Closed for 100 Days. Why Isn\u2019t Oil Higher? - WIRED Middle East",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGtRekdlT0g5d0JDYjhEbW1aTW4zb1BaR1lVdnhqOER5Vm5LeGhWcmpGTGR0YWk0YXViLU1rc050X3Q4Zy1uOEF6YktaOHU1MWVBOUJfODl5VWZ1Mlg3U2pKX3FNellNV2t2TmFmcC1qXzNXNTM5X0k4VUNuMWhXeWZCdXJYUC13amVvNkZvQk5zT1dyR3NwbjI2LTU?oc=5",
+      "source": "WIRED Middle East",
+      "published": "2026-12-07T09:37:13+00:00",
+      "score": 10.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran Claims Oil Tanker Hit Sea Mine in Strait of Hormuz, US Drone Downed - The Diplomatic Insight",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUdRVkFHQkFTeHdnVVIxcjFqSG1KTTlLVFpPV1p4SGtVWjA4aGlxUlNxREV6eUk1X0thb1dVYlFnVmtmTG91X3RXZnFzUVU0a0dRQlVScGNuc0hTWlNjOF9BNEd0b3ZWcjZxU3AxQkRCVnVEdDJITFlCSDZocU52ZUlB?oc=5",
+      "source": "The Diplomatic Insight",
+      "published": "2026-12-07T10:20:45+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-05T17:47:45+00:00",
-      "score": 9.41,
+      "score": 8.77,
       "tags": [
         "closure"
       ]
@@ -31,19 +52,20 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1RfM0xGYnU3WHhSSXZBS3FYYU5TUDJfX2JHWEFDWG1EX1hkckhZb1lZX3E3S2MyZXZQZmpDQzh1c2NkQnBja0huNEtoMGJhR1owdFdZVW5PNmRzV2g3c2NvYnk5M0ZwVXk5V2Jla3JwWlo2SlY0Skx5YmF5S2JPR1BUcHFGWHlxREJFSmhsb1M4YlFmcHp4WFVB?oc=5",
       "source": "TodayPress.tv",
       "published": "2026-12-05T15:06:00+00:00",
-      "score": 7.41,
+      "score": 6.89,
       "tags": [
         "closure"
       ]
     },
     {
-      "title": "From the Doha Forum: Qatari Energy Minister reveals the scale of losses from a potential closure of the Strait of Hormuz, along with expansion plans - \u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNME9RR3lXUnByU1pUS2FkZU5kdkFSMEtiUWI5c2pVakZySm5rYzdOSjluc294ZnVsaTZUU3dZUUpoY090bkZjc0hhcUFYdV9XdmhSVWJaMHUyQjU5TXlqZ0hOSmxPYU9jVzEyaE54RElyVktFdjBYaElZejZrS2o0anVrM2xGNF9XSHM0N3BGOWoxY1dZNjEyZmU2b3pfaWdHZ0VISGlPelpOZGV4UTNCWE9uMXJBMV9LbGlzYjJtaVBqM1pqUkRIZm81MmVsZ1ppWGhNX1EyR3pPWjBzQ0lwamtWLUZSYjROV1JtUTIweGdTU2lwSFhrLURGYXo1S2RtcEVvRlBMS0Z5TEVYR01IVklvWU9kN3c0dFZRV0x3UnJYaVl4VEVZUF9B?oc=5",
-      "source": "\u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
-      "published": "2026-12-05T11:02:53+00:00",
-      "score": 7.23,
+      "title": "US forces destroy mine-laying drone boat in Strait of Hormuz - Stars and Stripes",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmNvbndjUUE2WXFhdVgzOFBtRjItTmlsRVNoR0lRU01VQjI3bjRoWmhSTWxQdVFjN3JCWTJwU0UteTFsMTM0VGY3bU82ZERmS0hqUE03NEs0eFhtcnFMcXFKQXhvZjhpdjB1NGNjdlc3VUUyNXBqN2lFMDhJd19mUU9OQVhPNC05ejZJY01pQV8yRThtOF81elo0U3FiZEhUT2lFNDNpdng?oc=5",
+      "source": "Stars and Stripes",
+      "published": "2026-12-04T19:13:45+00:00",
+      "score": 6.76,
       "tags": [
-        "closure"
+        "closure",
+        "tension"
       ]
     },
     {
@@ -51,7 +73,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUI2VVFYeWVjQ2g5UGZFdm9TQzBZNEdReV9kTHFOSDY5RU44Y0tNVTVtUEliSy1GM0hlY3pFaldBQng0UWZmeFlRZFBoQWloZm15cnFJVFZ6ZHI2NVlNNmVFNFBCRFJwVk1OS1hVQ0VTRG1oR25zX2NzQ2ZFRVhvYWxsWjZjQmFxcVZGX2IwamFMa1diRzZKNDFZX1Q5M3NqT2pzMW5iZnA?oc=5",
       "source": "CBS News",
       "published": "2026-12-04T12:45:00+00:00",
-      "score": 7.01,
+      "score": 6.44,
       "tags": [
         "closure",
         "tension"
@@ -62,10 +84,30 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUd6UmZwbmNMR0ZVaGlwTG9uUnVEVFRoQ0hiZ25Ic29aa1JrczFORXluS1IwZ0tDeEhBTm4yVG9GMjlpbjV4dUw3eE5ZNDY0b0s4cTYzZ19iVzVEX3Z3Z1N0VjFjalBlMUlFNDlTSGhDOHhLTFNRRGo4UE1xcl9CbmMxalEzNHZ2QmY4bTJYSkhkcEpUUGhkblFzbDd1Zw?oc=5",
       "source": "Arab News",
       "published": "2026-12-04T12:15:04+00:00",
-      "score": 6.99,
+      "score": 6.41,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "Iran\u2019s navy says oil tanker caught fire after hitting naval mine east of Strait of Hormuz - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVhqSy1abzllM2pCWEZKSUNSeGJhYzJuYVhWaW11T0hiNkJSUkQ2NEZBYlZ6eEdsWUNZa24zYzYzWWJHY2RMc2NMbzRnRElHVnN3Z3ozVlllS0U5aEJodXBUbmMxc1dTVThRaDdrWEJaWGNtM0R2d0hxRkVzcGczQ0VOVXpCMFNBemF6VkpuTm5LVHV4aFctSkVKQ0tRUnMwSGFwXzhuVlNKYS1lTHBvSXdpT2tUdnE4NHhlLWlBLUhuNXcyRU1ySXdR?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-07T15:46:14+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran says oil tanker exploded after hitting naval mine east of Strait of Hormuz - A News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbkdrM1dFNzA0eHVwME1nM2EteTN5Z1psM09MMkxVcWItZ1lFUTdEWmJTeU1JOW1NTkNPWlc4a1ZIUGJabG9CWE5tQUdyamZuZTdZbnBySGFBckVxbFZNREVFajNwc2dRVnBWaS1Qb0FQaFBQZ2t3WDZEdHZPeVNmZ1ZHQXM2ZnZ4SHFQcjltTXBBZHFjVGd1cjJOalg2d1BtS1JFcEg1Z3NfeEtWbUFHWDVHU1BYQ3VQc05xd28wOWRkckV2SjNHdHl6VQ?oc=5",
+      "source": "A News",
+      "published": "2026-12-07T09:41:26+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -87,50 +129,10 @@
       "tags": [
         "closure"
       ]
-    },
-    {
-      "title": "Sea mine sets tanker ablaze in Hormuz Strait: Iran Army Navy - Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0EzZnFRNEM5NnlOSC1wZ2lpVGt0UnJQQWFiZW9kS2FGRWRUUkxBUEZpZVprYkpaVVphU3VPd21iYlV4eXRXV0NWM3FMSWo4M1VLaG8wNFRDdGJ0WVZaQ054enVtWjhvOXFqWVJEWTZ4MHBleDY3M2pjNnpFSGZHZUZhMjlTV2Rmb2hKZlJHdGV0a2lUZjJEbnVONA?oc=5",
-      "source": "Mehr News Agency",
-      "published": "2026-12-06T19:37:00+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Oil tanker catches fire after striking sea mine near Strait of Hormuz - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUdaR3dJa1lObEZLYlZMOEJTbU9QWnNxcDFHRDFxU2R1OGR1OXlGQ0hGTVo4bzctZEg5bW9vRDFHUGkwVXdXMVRLRC1xNXZfdWpmTTdMZlp3dXNuWE0zbUhxajgxUzN2S19yRXgwTFhrNW1vTjVtSHJMNlUyNzgwT0xR?oc=5",
-      "source": "AOL.com",
-      "published": "2026-12-06T14:52:28+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran Says Tanker Hit Mine, Caught Fire in Eastern Strait of Hormuz - Palestine Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXR2VENMT0NESGNYSjlfNjZ6d2dXTHpIMW9TUWhEdjMxQk14TmxocThKMUdhQTEydVRlZWQ0Y2lOSDhsb0l4bm1uUVdiMFdCXzJvUGVfQ2tZQ25zZnYzVFFiTExYV29RMHc1dC02SWotc3l0dXZEckNJV3FmS2hHdU1MTFdJNXYyX1VUWXNIYlBQNEJnVU9zNXlNWEMzWWtfWFZB?oc=5",
-      "source": "Palestine Chronicle",
-      "published": "2026-12-06T14:35:44+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iranian army says tanker hit mine east of Strait of Hormuz - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG02LVlXZzB6blNqT0VrMmR4a01tS1BSVG9pSUhxQkdSTzJYQXNjMDN2VXZMMVhuLU01UTdiUDJtYlFhOEJmMk1HclVhdjVnUmE5d0VhZV9NU0llTERta1FTUDJjbXpHN2R5VXdGV3c3RHR4SVdjX3JvelRmVWoxSHZpZWJESURPSy0xWHdBQ2hGcmd4TXVPMnJQTF9RQy1BY1A1NFlOanU?oc=5",
-      "source": "The Times of Israel",
-      "published": "2026-12-06T11:55:57+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
     }
   ],
   "brent": {
-    "price": 92.97,
-    "change_pct": 1.46
+    "price": 91.88,
+    "change_pct": 0.27
   }
 }
