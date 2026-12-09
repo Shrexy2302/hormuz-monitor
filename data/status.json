@@ -1,17 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 252.6,
-  "closure_signals": 17,
-  "articles_scanned": 244,
-  "updated": "2026-12-08T16:08:02.675758+00:00",
+  "tension_index": 272.6,
+  "closure_signals": 19,
+  "articles_scanned": 249,
+  "updated": "2026-12-09T01:58:54.016032+00:00",
   "headlines": [
     {
       "title": "Iran Keeps Strait of Hormuz Closed as Shipping Attacks Escalate - K\u0131br\u0131s Postas\u0131",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmFDdFpvdG5TUFVsb0NtTEJXZjZJRjN1aFJpQ3BnYjFYcnI4SU50UVNEOHhZeExXTlVvMjZJazNhZmJIeVJESU9Ua2dEaWRBMG5TcFpuZnR5dk5MaGpSNmdYWUhHWVBDZEdnWlNrY1FDcHI0OW5HSXJPOHAyaFRQakYwZjc5T2ZkLTU4QjFtUHFmUHNuMDV6NVlLdkhMakZhQmZCRk0xLVJiMkRLSGtZM1hkanFnTGl4?oc=5",
       "source": "K\u0131br\u0131s Postas\u0131",
       "published": "2026-12-07T21:50:29+00:00",
-      "score": 14.0,
+      "score": 13.68,
       "tags": [
         "closure",
         "tension"
@@ -22,7 +22,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTZXR1ROWGtQdENyMmRkWFFlYTlVY19SZE9PQ1JoS2M1aElLRy1uLUNZNkNZNWpPWEtlQ05abmhteTkzNVdWb2lOMExKbmJCdnBfaVkzVzVvd05pYU5EdmZETFg0OE1aZEJpa3NZYXF5bzNHS0RjWFpmandzQTZTVVZyWU1nYmpIdjBYaWpXYUFhcHhWUGs1Nnhn0gGfAUFVX3lxTE0wRHVVZjFKSS16YUoxX3dSZDNyc3EzRjhOSF9nZ3ZUaldYVXNmdEp0R0NvQmVhSUp5QjZuZkpjZTNILTRSQU9tOGpmNzdFS0U3TWRlR3dvWnZnNEdQQ3pjMTlZXzItdHc0RDZ0bk04MGhIRWM3SDVSa1Vkak5sRjVfb0E5WFFQcC0tbVc0bE9Td1B6RXR4Y3phYl9jajF5Zw?oc=5",
       "source": "Inquirer.net",
       "published": "2026-12-07T22:52:00+00:00",
-      "score": 9.0,
+      "score": 8.84,
       "tags": [
         "closure",
         "tension"
@@ -33,7 +33,7 @@
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVE1ncGk3VlRvLTJ6QkdSYW5scmZtQWNZUk05cU5MaFRWaGZuOTU1UldMSUdqMDM1NS1tQ1lnNmlLYmozc1NHTklpSEtiNDFSR2NaMkJwbG9CUlFnWkJYblJhLUI2RXFXbjhxb1FOMVBqandlUnhaU1BrYW4xajZpc29UaWdHRmtudEdwNkFrV29QQVV4VVNSUGwxWDZ5LWRCOVUyc05xMEdSX3djRTlzS0xTSXZGQXJRYlk5UFdXWHc2U3Y5YVdmM2V5QXZ3RG5GVjBsRE5na3Y?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-07T15:46:14+00:00",
-      "score": 8.98,
+      "score": 8.49,
       "tags": [
         "closure",
         "tension"
@@ -44,7 +44,7 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUdRVkFHQkFTeHdnVVIxcjFqSG1KTTlLVFpPV1p4SGtVWjA4aGlxUlNxREV6eUk1X0thb1dVYlFnVmtmTG91X3RXZnFzUVU0a0dRQlVScGNuc0hTWlNjOF9BNEd0b3ZWcjZxU3AxQkRCVnVEdDJITFlCSDZocU52ZUlB?oc=5",
       "source": "The Diplomatic Insight",
       "published": "2026-12-07T10:20:45+00:00",
-      "score": 8.71,
+      "score": 8.22,
       "tags": [
         "closure",
         "tension"
@@ -55,7 +55,7 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGtRekdlT0g5d0JDYjhEbW1aTW4zb1BaR1lVdnhqOER5Vm5LeGhWcmpGTGR0YWk0YXViLU1rc050X3Q4Zy1uOEF6YktaOHU1MWVBOUJfODl5VWZ1Mlg3U2pKX3FNellNV2t2TmFmcC1qXzNXNTM5X0k4VUNuMWhXeWZCdXJYUC13amVvNkZvQk5zT1dyR3NwbjI2LTU?oc=5",
       "source": "WIRED Middle East",
       "published": "2026-12-06T08:00:00+00:00",
-      "score": 8.21,
+      "score": 7.67,
       "tags": [
         "closure"
       ]
@@ -65,7 +65,37 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-05T17:47:45+00:00",
-      "score": 7.43,
+      "score": 6.88,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran Claims 7 Tankers Hit Strait Of Hormuz Mines, US Denies - https://houseofsaud.com/",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DUTd3UUc4Mk9QVWl6bHpreFNrVkNveTg5TkFZYUdETGJVa2MzNWd6Z0dYWmQtcFdDSjhBalcxdFZDVFBpQ1hJN1lQWkhsb3Q3ODd1YTJwMjdaVGcyMEJoeUh3QldOZFRUamZva1I5TGdMSDk1R09vSmhn?oc=5",
+      "source": "https://houseofsaud.com/",
+      "published": "2026-12-08T23:45:38+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "UPDATE - Iran says 4 oil tankers caught fire after hitting naval mines in Strait of Hormuz - US Muslims",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWjdwQko2azFENVZ0RklpRGRiWVFsTjE3azVsSkh3RnRBLTZRc3VpaEVpZkRRUUpqRHRoZXZjNlAyM2JtanJScjFDRkI4aGFia0paV3dQX3EyWDNpWlJ5Sy12Skd2bmNiakFlay0zczBoRTBGMzIyZWo4clcxM3pkbndLUGZsaXRveElacTFTd3FoWEtqb0w2Nk1ZSUNpeWpmLUJJdU90QXVSckowVXpVN2JmNWdNRDFodzZtS0ZvTlZmenpnVDlfODZUNNIBywFBVV95cUxOWjdwQko2azFENVZ0RklpRGRiWVFsTjE3azVsSkh3RnRBLTZRc3VpaEVpZkRRUUpqRHRoZXZjNlAyM2JtanJScjFDRkI4aGFia0paV3dQX3EyWDNpWlJ5Sy12Skd2bmNiakFlay0zczBoRTBGMzIyZWo4clcxM3pkbndLUGZsaXRveElacTFTd3FoWEtqb0w2Nk1ZSUNpeWpmLUJJdU90QXVSckowVXpVN2JmNWdNRDFodzZtS0ZvTlZmenpnVDlfODZUNA?oc=5",
+      "source": "US Muslims",
+      "published": "2026-12-08T20:55:48+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Another Oil Tanker Catches Fire After Hitting Naval Mine East of Strait of Hormuz - WANA News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMWVEeXEyWDBqbzluMjJIS1lMdlJGaTlnLVo1UHZ1NUE4RDdnY29kOC1uMENPZktRNVFycVpNS0lYLTVZSU9hU0RnNUZTYXVRbUh0MkVSaTdzWEV4YWk2VTd0Ui1sWExNaW4yQlVFdDJVbmtHVWF5YjdjRGVPTzhZWWR3ZUpBYjkwUUN4OWdYX3lmNlNObDlybVBBU2QydmwzaTAw?oc=5",
+      "source": "WANA News Agency",
+      "published": "2026-12-08T16:26:38+00:00",
+      "score": 6.0,
       "tags": [
         "closure"
       ]
@@ -74,7 +104,7 @@
       "title": "Oil tanker hits naval mine in Strait of Hormuz, IRGC claims - Quantum Commodity Intelligence",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUFvb2w1Qm1iYV8zZEVPSDQ2YXJGWUVxWW1iS042ME9WSEZHVmRVcTllTjQyLXUtc0NPaE54ZU85U0RiSnF0NkdVU0hKbjY2OVVyRTAwbUtKcDhkZEM5OFVJNFR3MjRDeENqc0V3N1dPOC1kRndrS3ViNTlka2prYzlCeEk1eFNqbzBacDd1ZmtTWExSdFE5NWdjY2stMzZBdzlZ?oc=5",
       "source": "Quantum Commodity Intelligence",
-      "published": "2026-12-08T12:44:07+00:00",
+      "published": "2026-12-08T12:47:07+00:00",
       "score": 6.0,
       "tags": [
         "closure"
@@ -99,40 +129,10 @@
       "tags": [
         "closure"
       ]
-    },
-    {
-      "title": "Four Tankers Catch Fire after Striking Mines in Strait of Hormuz: Iranian Military Forces - Tasnim",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFVpRFBWdHlUcEFrLVdDaFZpTkEydDdwdTVCc0x3NjlzZDY5NnVyWHRYV19DSjRmdmVqOXRoZDlidENDOFI2T0tiVkk0bUQxNXVmSEN3MnVLVXNDcFBHbHVOOWd2RkdjcmY5SU1nbzRnU0sxeU1RUC1CWEtpZV9qT09ZcXg0eTd5UEgwNTBxclVub1FFbEt4Y2ZueWZPRkpZcC14S0dEN0Y2cTEzU3RnZEJXWmMxeTNaZFdFQ0pxRTZIVHY4M1M1SExmdGpLTlhYSU1FQUZaY0vSAd4BQVVfeXFMT0hjXzBJcWJMQ3dpOXRwN1lfLXlDbnM5ZVFKX1hCNXhPT09vOC14OWZsMEhqUHBKYjM2d0ZNS296ck9nWjlGbkc1c0dob2dHdGgzY05TYnZ0R0xTRUJCMHN2WFY3N1g3YmJ0YWlpZGVKc1Z1WU5qY1NiWWxMa2loT3dvalFTS245c3ZXMWk3UGZ1NG9HUzNWRUZ3LVRfSmYtenFfU1dsaGRNWlZYd24wenhRNmRva0VBRDA5TEdzanpFMmhjcXItcXROZzNXSElHa19qRkpwd1EtX1g1VzN3?oc=5",
-      "source": "Tasnim",
-      "published": "2026-12-08T07:33:32+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Oil tankers on fire after striking mines in the Strait of Hormuz - The Brussels Times",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVZ0Zm8yRUVYOXNRZ3pXLVMtWnZtWDZmNVlkOUJyVVlmOUhUdnBTR2FMS2Mtc0l2dnMwMXpXQXV2MVN2dTlNekNHQkVKcllsY3c1MmRyb1I2aENlLURGSjBfS0NZYW85X3hCN3p2Z01fRk5KVENBaV8tU0x5bnpUNVhhVzBSRGRDTWVGNnFBLUNfemZ4bHVxSk0zNTJTRV96SDFvNg?oc=5",
-      "source": "The Brussels Times",
-      "published": "2026-12-08T04:30:00+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran Says Five Tankers Caught Fire in Strait of Hormuz After Hitting Mines - Democracy Now!",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnB6OW9ORlQzUHZ6YW1WbUh6VldudDBnMWYycnV5QjFuRG9KeExYSUxNT1Bld2g5eW1nM0Uxa1VXZTZiQUMxVkFkVjZqaUZXV2NSbjlYd1JhSmxxYkNzVmRSTjNHRFFaMHFuQlZlbUFPU3V5UWE3bnJFcktQOXJvM282cjR0eUZER3U2MlR2VFlkUDVkcEZVQ3pIM0Nwbmo0OWtkYm9TVTBhMW5HeWpzdDB2LWYyMGJLMWFhRWNlNkI?oc=5",
-      "source": "Democracy Now!",
-      "published": "2026-12-07T15:57:40+00:00",
-      "score": 5.99,
-      "tags": [
-        "closure"
-      ]
     }
   ],
   "brent": {
-    "price": 89.7,
-    "change_pct": -0.21
+    "price": 90.85,
+    "change_pct": 0.11
   }
 }
