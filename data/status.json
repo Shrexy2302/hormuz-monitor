@@ -1,17 +1,27 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 229.5,
-  "closure_signals": 16,
-  "articles_scanned": 250,
-  "updated": "2026-12-10T21:08:27.468359+00:00",
+  "tension_index": 220.5,
+  "closure_signals": 17,
+  "articles_scanned": 248,
+  "updated": "2026-12-11T10:59:25.426759+00:00",
   "headlines": [
+    {
+      "title": "Strait of Hormuz Closed to Israel-Linked Vessels - WANA News Agency",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xTWJadGtRVnRZT0J3ZW9MdUZvYjU5UE5VQTVFOGwydmJMdXlkaFpzdEEyYmpyR2pFQlN6NmdjR2ZMSFdlQ19fSkMxQ0lmVFlhejAwaExrRzBqUGdTZEdiYVgzNWExSjg5YjEybDJScTgzLUItbC1Z?oc=5",
+      "source": "WANA News Agency",
+      "published": "2026-12-11T06:44:49+00:00",
+      "score": 10.0,
+      "tags": [
+        "closure"
+      ]
+    },
     {
       "title": "Iran Keeps Strait of Hormuz Closed as Shipping Attacks Escalate - K\u0131br\u0131s Postas\u0131",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmFDdFpvdG5TUFVsb0NtTEJXZjZJRjN1aFJpQ3BnYjFYcnI4SU50UVNEOHhZeExXTlVvMjZJazNhZmJIeVJESU9Ua2dEaWRBMG5TcFpuZnR5dk5MaGpSNmdYWUhHWVBDZEdnWlNrY1FDcHI0OW5HSXJPOHAyaFRQakYwZjc5T2ZkLTU4QjFtUHFmUHNuMDV6NVlLdkhMakZhQmZCRk0xLVJiMkRLSGtZM1hkanFnTGl4?oc=5",
       "source": "K\u0131br\u0131s Postas\u0131",
       "published": "2026-12-07T21:50:29+00:00",
-      "score": 10.32,
+      "score": 9.24,
       "tags": [
         "closure",
         "tension"
@@ -22,7 +32,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQzZFYlJTVVB4WFlJeGl3R0tHd1dRd3hIbzc3Y1dfaXV1S2lBWW5wYk0ycGJKQ2VtbkxlQ1J1RVVvTWtOaVMtSHpIXzJzaHJ1?oc=5",
       "source": "https://theins.press/en",
       "published": "2026-12-09T19:33:38+00:00",
-      "score": 7.93,
+      "score": 7.31,
       "tags": [
         "closure"
       ]
@@ -32,7 +42,7 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTF5MXhpYXJ5YldtMW1FSDhMX0VjWkZjNVVPN1ZsMGdieUlCSlB2cnFhUS1TVHR2SzRHamZROFZLQmhZSVkwSUxBTjJMakVYNS1xXzJMaVZwYU9hZ0NOX0NwQWllbTZ6aXhoRUk2SHhody1GLThuMF9acGtsTFVENXZmWFZhQlhMNnowVjkxYmhEUUVCV1Q1OHE3OVJLQUc5SUE?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-09T13:07:43+00:00",
-      "score": 7.64,
+      "score": 7.03,
       "tags": [
         "closure"
       ]
@@ -42,7 +52,7 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWNrTEE2ZHRqa3haQms0Z1UwRGl3dzdZVkJyZWJnUU9nd0RjSDlCNjNfM2szbFBUVTJ5SXRkNi1ZU1l0ZDR2aVZPSGNtYVU5ZnlnSTkzR2kxVUFweUJxelVWaFdJUHJUaTNkaXBVc1ZZV2dfbWk3YzkwWkh6enBfSWhrQVg1eWRiblFOamZtdVBiRjlF?oc=5",
       "source": "Mehr News Agency",
       "published": "2026-12-08T17:35:00+00:00",
-      "score": 7.62,
+      "score": 6.93,
       "tags": [
         "closure",
         "tension"
@@ -53,10 +63,50 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1p1cGg4ZDhib0dsd3Uxc1JNTW40anZNQW1NNUdzeU50dFhqaTdLOXk3N1FFelFhUUFDTG1pRThBX1pFbUNCYVNSMGZGM3hLbFoyemJ3dGlHSW4wVVBjcGlQZGZMQjdzXzhJRERjeTdlMmZqNk1LbnV0UGM2T2dXeXpn?oc=5",
       "source": "TodayPress.tv",
       "published": "2026-12-08T17:21:00+00:00",
-      "score": 7.61,
+      "score": 6.92,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelJZY1IyeHo0MVVCREoxUW1fSjYyUzRZOGFySjZmeExoMlQxWVdKbUlkTFIwMW9wbUd3VWpsbDVTdEU1TFY0Q1lEczNsWWFYRzdsZHE4ZENrV0ROekp4N0lrQWNfRVdCZEprbG5qYnRtVV9FTmh0ZzZITGoyblJ6dEQ0YkcxOTRvWlJHRVhJTUh5YzVEbkRmRGs5T2hEZl9yQUNhTDJvVEVfd2dPS1JxQ3prZ2Q0SHhxS0wwNGp3?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-11T10:40:49+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz - Muslim Network TV",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2NUd3ZuQnRtQUVuUll1azJiemZzUXRGcWo0VnhvN29vOVI5dFpDdjZoRk9jWElEMWktSDh5dFVVa2FiYnFiR1puS0Q4ZG5SbVA5WnZlSk81ajZ5ZGpEMlIzNzlveFRQbmRGZHpoQ2FRT0xQdFZUSk5mbHVaUUx0dnVFWEp5T2pmOUJKOGI0cHdZREdWQ0tCSk55V3M0NU5hQkRPejFVeFRGUQ?oc=5",
+      "source": "Muslim Network TV",
+      "published": "2026-12-11T07:18:45+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran says oil tanker hit sea mine near Strait of Hormuz - AzerNews",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIVHpBNWVJVWhIeHlxQ0NlY1FCTkpRTTYyRUxYZEg3ZXc3M29BOHJuNHlnU0cyVlB0MU1BMmJ3M19OZXZvenpoOFd1cnE3dUdLZEJhMA?oc=5",
+      "source": "AzerNews",
+      "published": "2026-12-11T06:00:00+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-10T12:52:46+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -64,7 +114,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTZXR1ROWGtQdENyMmRkWFFlYTlVY19SZE9PQ1JoS2M1aElLRy1uLUNZNkNZNWpPWEtlQ05abmhteTkzNVdWb2lOMExKbmJCdnBfaVkzVzVvd05pYU5EdmZETFg0OE1aZEJpa3NZYXF5bzNHS0RjWFpmandzQTZTVVZyWU1nYmpIdjBYaWpXYUFhcHhWUGs1Nnhn0gGfAUFVX3lxTE0wRHVVZjFKSS16YUoxX3dSZDNyc3EzRjhOSF9nZ3ZUaldYVXNmdEp0R0NvQmVhSUp5QjZuZkpjZTNILTRSQU9tOGpmNzdFS0U3TWRlR3dvWnZnNEdQQ3pjMTlZXzItdHc0RDZ0bk04MGhIRWM3SDVSa1Vkak5sRjVfb0E5WFFQcC0tbVc0bE9Td1B6RXR4Y3phYl9jajF5Zw?oc=5",
       "source": "Inquirer.net",
       "published": "2026-12-07T22:52:00+00:00",
-      "score": 6.69,
+      "score": 5.99,
       "tags": [
         "closure",
         "tension"
@@ -75,64 +125,14 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN2tUVTRvaHk2Z3poS0NGbHBqSVgxUGFwd3ZqSmpqUDlINng0N0s0S3diOXF6T3Z4X2xxOTV0c2xkQmNUdXVmc0QyZHZiaU9FNy1sWjVNNDBPLXFjdDlKcjFWa29YZml4bEFVa3pTckNNY2xsbkNHQS1GV3JqUXhLUGxSUHNydlZYMF92R0hxZTVtUGZGaUhGMlR1bHMtRHVqOTRVSm9UOHNKMWtQZXdUQy1ycjhwcnBYQXF4ZmQ4UG4tcFhwMUhlZUtXOThTWDFQS2VuZVpaeHEzUmJDWnpReEppcGI4RmdoVEE?oc=5",
       "source": "NewsCord",
       "published": "2026-12-09T17:57:07+00:00",
-      "score": 5.89,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Oil tanker catches fire after hitting naval mine in Strait of Hormuz: Iran Navy - \u0646\u0648\u0631\u0646\u06cc\u0648\u0632",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3FvX2JCcTBWUmVaZVlxWXZyaExuYUpycUtRSEJmalhHeDdjeDJMVUlsQm8zQUE5N2p1aVFSaWVYeHpoVmFwcHpOc1JMM0VJT3RwV0hyam9taW1LSUxqeVNaNkZOdlRoUFYySmxMRWw0cWdsbzdNV0JSRzVxUHRYRE1LVGNaVUo4Q2NpclI0dWxyMW10cUVBb1Q2TkhGbDQySFRqdXM1YnZ5RzJlb1pGa3Zycw?oc=5",
-      "source": "\u0646\u0648\u0631\u0646\u06cc\u0648\u0632",
-      "published": "2026-12-09T15:55:50+00:00",
-      "score": 5.83,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran reports tanker fire after hitting mine in Strait of Hormuz \u2014 Anadolu - UA.NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaERDWHpzU3pIdzg0ai15eXg3MnRMZkJHQkYya0c1bW8yVzVReWg0ZUQtY1dZMW1PZkR2azBmQlhoX0hlSkctdlc1NkNYcjZNNHpZVlMya1g3VHo1dlRkZmRtSl9RaG5tS0FtNnJvLWlkaFNxTmZiVldyMmx3U3pRS2d1WWFFLVdIRmtxWGRzTm9EazFMWG10UDQ0clpyMk1WVTAxU2dhUDdfd0k2TTZRb2RRRmpzWTlKT2NnNVlsd1FuZw?oc=5",
-      "source": "UA.NEWS",
-      "published": "2026-12-09T14:17:54+00:00",
-      "score": 5.77,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Tanker Catches Fire After Striking Naval Mine East of Strait of Hormuz - WANA News Agency",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRms5N0hHbXFuYUhzUE55YUdVNXRzTWxIT3c1UHdIaWozYk1jRjJTNk1QMjVqVFRCRlNtMlY2ZTB2dmFfTzBSZGdQekJ1cFo4RWFRcEZVWkNuQ2tQa0FJdXZhQzBNLUpyeW1fTklIWXZmdldYcHh4ZlgxNVg1THczZmNDSjlUYS1vdlVJSlFheWRhWHNv?oc=5",
-      "source": "WANA News Agency",
-      "published": "2026-12-09T14:13:39+00:00",
-      "score": 5.77,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSnpBN0l6S0RRTTFaTjQwNmFNUnlBSHZxM295YmExR3ItM255SnJQb2UyZUdITFBqX2stZXo0a3E0emdMSVIwUHNHd0VfRm00allCQ0Nud2xMR0J2d3hxZlAwTGZMY21reWlxOTBFQ2lBU283clBicXJkSHlLOGdOSmtKSThROW00dFJYSnlkVW5zV0FfdnZOZnpKYkp6Q0VTajNOYzFEZUFWaXp1ZWNGR3pjN2w1c2s?oc=5",
-      "source": "Anadolu Ajans\u0131",
-      "published": "2026-12-09T13:53:30+00:00",
-      "score": 5.76,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz - US Muslims",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzhTSGtmSVJVWGE2LXBKMk5GOFZVNk5wZ09IVFFYeHhOTjktR0hQSUh3NzF5dlgyQm8tTG5GaWc4LUxLd0RGRk5DWXZjeTA4d3hkaHl1NDVOQnJwdnhYVGtacFNjdHkycVJLOEtXRDBMejRxb2dPZUZJMU5mVzNsUFkzMC1aUkN1SW1oaWJXcFUyRUh6Mk5nSjFmRFhOeHdaRWdoRHVwMUNNdFdDRGMxXzBSdXktSHc5NFo1NUlB0gG-AUFVX3lxTFBvOFNIa2ZJUlVYYTYtcEoyTkY4VlU2TnBnT0hUUVh4eE5OOS1HSFBJSHc3MXl2WDJCby1MbkZpZzgtTEt3REZGTkNZdmN5MDh3eGRoeXU0NU5CcnB2eFhUa1pwU2N0eTJxUks4S1dEMEx6NHFvZ09lRkkxTmZXM2xQWTMwLVpSQ3VJbWhpYldwVTJFSHoyTmdKMWZEWE54d1pFZ2hEdXAxQ010V0NEYzFfMFJ1eS1Idzk0WjU1SUE?oc=5",
-      "source": "US Muslims",
-      "published": "2026-12-09T13:49:31+00:00",
-      "score": 5.76,
+      "score": 5.43,
       "tags": [
         "closure"
       ]
     }
   ],
   "brent": {
-    "price": 89.73,
-    "change_pct": 0.03
+    "price": 83.2,
+    "change_pct": -5.64
   }
 }
