@@ -1,17 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 188.1,
+  "tension_index": 180.8,
   "closure_signals": 16,
-  "articles_scanned": 225,
-  "updated": "2026-12-12T19:26:01.154780+00:00",
+  "articles_scanned": 229,
+  "updated": "2026-12-13T08:03:24.693624+00:00",
   "headlines": [
     {
       "title": "Strait of Hormuz Closed to Israel-Linked Vessels - WANA News Agency",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xTWJadGtRVnRZT0J3ZW9MdUZvYjU5UE5VQTVFOGwydmJMdXlkaFpzdEEyYmpyR2pFQlN6NmdjR2ZMSFdlQ19fSkMxQ0lmVFlhejAwaExrRzBqUGdTZEdiYVgzNWExSjg5YjEybDJScTgzLUItbC1Z?oc=5",
       "source": "WANA News Agency",
       "published": "2026-12-11T07:50:48+00:00",
-      "score": 9.36,
+      "score": 8.65,
       "tags": [
         "closure"
       ]
@@ -27,14 +27,13 @@
       ]
     },
     {
-      "title": "Iran Keeps Strait of Hormuz Closed as Shipping Attacks Escalate - K\u0131br\u0131s Postas\u0131",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmFDdFpvdG5TUFVsb0NtTEJXZjZJRjN1aFJpQ3BnYjFYcnI4SU50UVNEOHhZeExXTlVvMjZJazNhZmJIeVJESU9Ua2dEaWRBMG5TcFpuZnR5dk5MaGpSNmdYWUhHWVBDZEdnWlNrY1FDcHI0OW5HSXJPOHAyaFRQakYwZjc5T2ZkLTU4QjFtUHFmUHNuMDV6NVlLdkhMakZhQmZCRk0xLVJiMkRLSGtZM1hkanFnTGl4?oc=5",
-      "source": "K\u0131br\u0131s Postas\u0131",
-      "published": "2026-12-07T21:50:29+00:00",
-      "score": 6.72,
+      "title": "Iran Closes Strait of Hormuz Again and Says its Negotiating Team With U.S. is Heading to Switzerland - EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQUpLYmY3MmdhWEdPakxDRnJuZ1M2eXFaOU4xQzlPejB0TmcwQXRLUEl1b2pxWV8zOG9DeFRXU240UUdPMWZIeWM3Nm1IVmtaUS1XSjZtZjY4M3BKR0lmOFNWZG5VSUloaGlhdDZYa2ljOWVYMHFocjZsQ0gwdTBNLWtZbWtJcGJURUZSR0JqVTI1OXE2aFdoM2lCSmRlQ3ZRTEFBR0ZjOFlFZHdZZkZza1kzZmRDZnVpRkFpRGdEVHZKd1JEUzdxaA?oc=5",
+      "source": "EnergyNow",
+      "published": "2026-12-11T22:12:05+00:00",
+      "score": 7.56,
       "tags": [
-        "closure",
-        "tension"
+        "closure"
       ]
     },
     {
@@ -48,21 +47,32 @@
       ]
     },
     {
+      "title": "Iran Keeps Strait of Hormuz Closed as Shipping Attacks Escalate - K\u0131br\u0131s Postas\u0131",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmFDdFpvdG5TUFVsb0NtTEJXZjZJRjN1aFJpQ3BnYjFYcnI4SU50UVNEOHhZeExXTlVvMjZJazNhZmJIeVJESU9Ua2dEaWRBMG5TcFpuZnR5dk5MaGpSNmdYWUhHWVBDZEdnWlNrY1FDcHI0OW5HSXJPOHAyaFRQakYwZjc5T2ZkLTU4QjFtUHFmUHNuMDV6NVlLdkhMakZhQmZCRk0xLVJiMkRLSGtZM1hkanFnTGl4?oc=5",
+      "source": "K\u0131br\u0131s Postas\u0131",
+      "published": "2026-12-07T21:50:29+00:00",
+      "score": 5.74,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
       "title": "Iran says it seized US underwater drone in Strait of Hormuz - Anadolu Ajans\u0131",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnZ4cHNMM1AtUHVucjlxOWpLU2V1R210M2Y5VWZFUndwME9SQ0tQaG5SMk9lNWJfM0JMQzBWWS01bkwtLWVtV2RWZFVxUTJvWXZ6X3pQWFBrVHBLNEpqakU3RXBTUEE2MXNDWlVzLXNLOTE0b182NlZuYzR4ak9LMzQ0cktmSGJIZDhrcFBVdVF1VUZhN29hMFJCTk81SVE?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-11T17:22:51+00:00",
-      "score": 5.93,
+      "score": 5.51,
       "tags": [
         "tension"
       ]
     },
     {
-      "title": "The Hormuz stalemate: America's blockade of the strait is a battle between Tehran's economic resources and Washington's political will - https://theins.press/en",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQzZFYlJTVVB4WFlJeGl3R0tHd1dRd3hIbzc3Y1dfaXV1S2lBWW5wYk0ycGJKQ2VtbkxlQ1J1RVVvTWtOaVMtSHpIXzJzaHJ1?oc=5",
-      "source": "https://theins.press/en",
-      "published": "2026-12-09T19:33:38+00:00",
-      "score": 5.87,
+      "title": "IRGC Claims Two More Tankers Hit Mines in Strait of Hormuz - IranWire",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdV9iUUt0UEF1Vkt3dGdZaWpXcmpja2tzMmtzNktISFlOd3BqcVQtQ1ozOUFYdDRRQlZISnVQdTJZTjJPN1BBbVhVOHNLQ2FsS2cwUGpJVk5Fb0RiR2NRMGdlbnNhejR2TkdhVHREOFV1ajVrY2ZTLTNaWFhQZGxnUmN4VEFJWjVUc0FVSGlEUXJTbkU1WXpkb1N2cw?oc=5",
+      "source": "IranWire",
+      "published": "2026-12-11T14:51:47+00:00",
+      "score": 5.43,
       "tags": [
         "closure"
       ]
@@ -72,7 +82,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXVrXzk4ZEUxMWIzcUZzRmwwM0o2RG9WMHZNTmNac1kzYmJUU2RPWnpmUmlwSDNLVko1QXlLQXEyNjlhZ0dxTFdWSVA2eFhoeDRJRzhMMmxYS0hVOVRPSHhLNXRtTDdETXFYbmNiSGx4VjdJYk9RNEpCRUZBcUVGSEs5bHlsQVhXNnJRemM2Mk9aN1REc09ERGJaV1VyWk1iNzFj?oc=5",
       "source": "Caspian Post",
       "published": "2026-12-11T11:45:33+00:00",
-      "score": 5.74,
+      "score": 5.32,
       "tags": [
         "closure"
       ]
@@ -82,7 +92,17 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX1VFTm5LX2IyOEVYOVRUZkt1TlJKdmtUNVA3NENhMGdWUnVHTEFpRm5VZzFhdmZmZnVuQU8xbGhkazdFSmY5Z2EtYXo2STlPMmY3Z1Y2ZHpzdjQ4YjJIRUxveHpWN3F5YXJPeGdxOGJsZFU4NDdWVlF2WnNDX0lIRXdfOFlXd3JnMkhwTXFMUHl3QnlhRVZvZGVJblZXVVJSREZxUHZvRHJwY3dqSThoSzFiWFN5Y1BMVG14ZEsxdkoyUlhTUWZFLUNwNkhiOTJfNDJkb0RXckJfUHdxcTltQW1POHhLc3RFT2c?oc=5",
       "source": "NewsCord",
       "published": "2026-12-11T11:20:23+00:00",
-      "score": 5.73,
+      "score": 5.31,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "The Hormuz stalemate: America's blockade of the strait is a battle between Tehran's economic resources and Washington's political will - https://theins.press/en",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MQzZFYlJTVVB4WFlJeGl3R0tHd1dRd3hIbzc3Y1dfaXV1S2lBWW5wYk0ycGJKQ2VtbkxlQ1J1RVVvTWtOaVMtSHpIXzJzaHJ1?oc=5",
+      "source": "https://theins.press/en",
+      "published": "2026-12-09T19:33:38+00:00",
+      "score": 5.31,
       "tags": [
         "closure"
       ]
@@ -92,7 +112,7 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmxGTVVZUl9RQktXTFFTbVdzVWJFQ1huSHVBR0ViLWJfSmJKd0JYcVhvUnhfLThCQ0VlWVFuNjdIaEd2LWNYeDd5b1F6Y0wzVXRTYkkwbEhUUjFqLUFlRzRncE40UFRQa1R5QVZrdndPaDJKRGtDa0x3cDNnc0xrNDhOaU1LOFduWXVvdDJWNG1GbmlmYTBhanB4clV2Y0tDenfSAacBQVVfeXFMT3BNdmlkMkprNTZpLWF2bDQyQXJ1ekcxWUJHeHRtNlg2TVEyRmxvM21GZTQ2SUcxV1ZoNTZ2cGtKRHBBb002UWxjYjRWdFQ3d20yV1ZGTEU5VlcwWmx5RGRIUzlpemNsX3dDSVc2R0VFZkh2dlo3NDI3X1hudjRLRG9kLXdoT3U2ejVGeEVrY2NpVjJwbWtkUHRTSnhuNTBnVHBWT2k5Q1E?oc=5",
       "source": "Tasnim",
       "published": "2026-12-11T10:49:29+00:00",
-      "score": 5.71,
+      "score": 5.29,
       "tags": [
         "closure"
       ]
@@ -102,27 +122,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXpuYlhzaDRPeG1IRjNFcmZ3YVU0ZXNENUNkMV82alRfSGIzMFp5bVVHOUVwSnhNSXRPRGc3TW1UUmVzdWVnakMyR0xMTjJORHZzMXRSWGNiMkcyUjB6V3EwRTJwdXU1QjBnRFhXRmwyNW1SMWVWbzFDV01JUnpXczEzOFpRNE5JVGJhNzNiSVZvcjBTTzJ1dTZ3?oc=5",
       "source": "ASHARQ AL-AWSAT English",
       "published": "2026-12-11T10:48:58+00:00",
-      "score": 5.71,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQU1BdEhHSTQ5VWtlcU9aay1IWHRqT2NwX1pxTkw4S29Od1Z6a3hkd2VOQzlGQnlYZk9xd2h5UU5nU0V3UE41SVBUTWtwOW94dUtkc0w3WG9veURUNWxkbXRBSzNfZ3llRnU0YlZiUkF6QzFraXRGTmc4UlFHOGstcHFiMFZPaXIwUExCYXZwWTdVZDVmdEJMT0l2N2FzV3VhellfWU5zZ1JFRHRWN1pQUzYyeUNnSTctNzZzZ0dMRDdiV3c?oc=5",
-      "source": "Anadolu Ajans\u0131",
-      "published": "2026-12-11T10:40:33+00:00",
-      "score": 5.71,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz - US Muslims",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQnd0YnUyeTQ2YzhId0RDRjE2T1laWkF6QjhqV2dac2FsUGt6VzhaX1EzdThBR0g5ZVBSejZ4cnNObkVyMG5feGxlMjBQYlo1MEpmczFHTlZ1OGtZOTFyYUdJMXc5S05JRVlYaTY2QTlZay01akZwaTk4ZVd0eXRuZ1FqTUNYcTZsbDNYd0YtRkQ4NkJnamVIQ1loWk5wNUxxOE13YXlrWEstblVIamk3VVloRnNNSTZuckI1VnhsRDRNc2dpdGNGN0hB0gHKAUFVX3lxTE9Cd3RidTJ5NDZjOEh3RENGMTZPWVpaQXpCOGpXZ1pzYWxQa3pXOFpfUTN1OEFHSDllUFJ6Nnhyc05uRXIwbl94bGUyMFBiWjUwSmZzMUdOVnU4a1k5MXJhR0kxdzlLTklFWVhpNjZBOVlrLTVqRnBpOThlV3R5dG5nUWpNQ1hxNmxsM1h3Ri1GRDg2QmdqZUhDWWhaTnA1THE4TXdheWtYSy1uVUhqaTdVWWhGc01JNm5yQjVWeGxENE1zZ2l0Y0Y3SEE?oc=5",
-      "source": "US Muslims",
-      "published": "2026-12-11T10:35:19+00:00",
-      "score": 5.71,
+      "score": 5.29,
       "tags": [
         "closure"
       ]
