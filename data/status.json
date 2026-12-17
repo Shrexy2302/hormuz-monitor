@@ -1,19 +1,30 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 334.6,
-  "closure_signals": 15,
-  "articles_scanned": 223,
-  "updated": "2026-12-17T20:15:35.137020+00:00",
+  "tension_index": 304.8,
+  "closure_signals": 16,
+  "articles_scanned": 213,
+  "updated": "2026-12-17T23:44:14.103376+00:00",
   "headlines": [
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-16T22:33:03+00:00",
-      "score": 10.0,
+      "score": 9.93,
       "tags": [
         "closure"
+      ]
+    },
+    {
+      "title": "Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXUtMGxpTFc1QURpQU1Xel9QcEVycWlHU2ZhSGdOOHM1dmdnc1pQdmlPSXhlZVZLWXRQdlFaSGJlcmFMMlE0ZHVYSC1PVEJDMFMxUmI3aUdFLThZX18xMlRlbW5ZUTRfc0lQcXdJS0JBdGthNzd4aUIzdVdUQmloU3NVdzVfMzMzWU5rc25EYTNWTGVsRHVTaEtUczNMbmZORTlrcmR5a0hycTBhV2Y0M1luLTkyUUQzdWpwZVpXbw?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-17T20:40:09+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
       ]
     },
     {
@@ -21,7 +32,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTBhSFEyVllFeGdtWHhlVE1tSUhJMWxGSUJsUjAzZmxRUDJ6aEZRcmt2U2VaZy1OM2xRckc5ODMwUmJjdkJiVllLOXhnMXc1OTRTSXZ1R0RVZzZDSjJ1aGhXMGw2S1hDWWNBc0o0bm9VdkRNZEdoRkNpMjVVQUR3NkQtemVXUnVtd1RrSUcxUW5QV2RVWFoyR3pSM25kcUxvTXdaYkdtTjlmZw?oc=5",
       "source": "The Times of Israel",
       "published": "2026-12-16T07:19:54+00:00",
-      "score": 8.35,
+      "score": 8.18,
       "tags": [
         "closure",
         "tension"
@@ -48,20 +59,20 @@
       ]
     },
     {
-      "title": "Iran says ship catches fire after hitting mine near Strait of Hormuz - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVEJPRHNKMlA2c3FiWVlZa0ljOTdtUVltMkdhSWgzZXJNbnBLRE1NejRiS1VONXBxejFEcXF3Qkxfc0hQUjE1NUpIMU1jYnNWQ0pDMHN6MWFpeE9BRWdlMGx6TGluMi13N2VKYTZtLTdZMzZ3aHYtdVlBM0VWcDV1c1JHclNKNVZ6S21FZVVzakNfSGNnQWdtQnpIYUR4amxNYndTTVVGRFF6X18tZkZrNUo4QlNtTmc?oc=5",
-      "source": "Anadolu Ajans\u0131",
-      "published": "2026-12-17T18:01:15+00:00",
+      "title": "Four oil tankers hit mines near Strait of Hormuz in single day \u2014 Iran - TRT World",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzMEhNZ2pMZDlTRVNNMTVMb04zU3RGVVI3V1Q2el9FU2lKY3cwa1U5QV85c08wRVhYQVE5ZWJZQ3kxSWdLNVZXSmlrVVcwQnpFZzVMV1d6M24?oc=5",
+      "source": "TRT World",
+      "published": "2026-12-17T21:54:26+00:00",
       "score": 6.0,
       "tags": [
         "closure"
       ]
     },
     {
-      "title": "Four Tankers Ablaze in Strait of Hormuz, Iran Says, Blaming Mines - EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOemZSeXRoNHpZdXNnTlVJWllGS2VIUkNaQkR3Wnp2N21yVnVncjZYSm9VaEJTOUw4NExQQlhjdkxpUV9YT2ZySmVkSXJtczYxRTlPWWo3M1pXaHVhMURNeUdGLVVURXdtTDJJS1d2QVlaNVZYZ1BuOXNwZFFBeFNXVDZuS0lWSjNWNmN5cGNVb1I5c21UZndoYw?oc=5",
-      "source": "EnergyNow",
-      "published": "2026-12-17T14:39:20+00:00",
+      "title": "Iran says ship catches fire after hitting mine near Strait of Hormuz - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVEJPRHNKMlA2c3FiWVlZa0ljOTdtUVltMkdhSWgzZXJNbnBLRE1NejRiS1VONXBxejFEcXF3Qkxfc0hQUjE1NUpIMU1jYnNWQ0pDMHN6MWFpeE9BRWdlMGx6TGluMi13N2VKYTZtLTdZMzZ3aHYtdVlBM0VWcDV1c1JHclNKNVZ6S21FZVVzakNfSGNnQWdtQnpIYUR4amxNYndTTVVGRFF6X18tZkZrNUo4QlNtTmc?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-17T18:01:15+00:00",
       "score": 6.0,
       "tags": [
         "closure"
@@ -116,20 +127,10 @@
       "tags": [
         "closure"
       ]
-    },
-    {
-      "title": "IRGC Pushes Myths About Mines in the Strait of Hormuz - The Maritime Executive",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JUWFZUOE1wWlRDdW15UDRpd2M5dHJ5dTRxTFZKcC0yY2drTFFzWGQ4WVdtTnFYeHFIUzZWcmRpRUtkS2ZFRmFhZXBRODFyRERvQmZLT2N1Ym5uWThNdmNaNGQyeEN4XzRXOXNFMV9TQ1J2Z1M5Qm9FektQanpLQ0lqWGlzamUyZ2NPYmpxRHVINVJZUFIw?oc=5",
-      "source": "The Maritime Executive",
-      "published": "2026-12-16T16:30:20+00:00",
-      "score": 5.87,
-      "tags": [
-        "closure"
-      ]
     }
   ],
   "brent": {
-    "price": 87.34,
-    "change_pct": 3.24
+    "price": 87.21,
+    "change_pct": -0.57
   }
 }
