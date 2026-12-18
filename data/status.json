@@ -1,21 +1,11 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 280.1,
+  "tension_index": 310.6,
   "closure_signals": 16,
-  "articles_scanned": 210,
-  "updated": "2026-12-18T16:24:24.968619+00:00",
+  "articles_scanned": 226,
+  "updated": "2026-12-18T20:41:04.293520+00:00",
   "headlines": [
-    {
-      "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
-      "source": "EnergyNow.com",
-      "published": "2026-12-16T22:33:03+00:00",
-      "score": 9.01,
-      "tags": [
-        "closure"
-      ]
-    },
     {
       "title": "Two more violating tankers strike mines in Hormuz Strait - PressTV",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2k0UXh0dDJrZUtMelBjQ2QyRXZ4VUhtWUNCTVNGdGtPTmpabk50a0Q4WDM2enZEX1A3TFlzVHZYN0dMZGlPRE9ReUEtSDk5R1dvU3h5bEs2TVgwVnZVanMxNjh0V05HcWMzcTdhYzIyX21oWl9hallEQkhQSC1aRDAyMXE1cUNmLUxmaUdoNzdGc1lhMWpSLUpySWQ0alVOLVJWX1FsMXExYlU?oc=5",
@@ -43,7 +33,7 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm85VjQzRVB3OERQbmxVb2RTRmw5QnRGcWJfOFJQemRERUpySUY1eTFqenpheDdYenA4WlRlcnN0VXVZRi1YZXJ1VXVMeV92YUpnc1JNX1piXzdHekloQmlDZXFUTG9SbFRfa19EZU1rRnM0NHIxbWNFWmw2cmR3YkhZS29YY0lkRlRRX1NIUm9rSXM?oc=5",
       "source": "\u0646\u0648\u0631\u0646\u06cc\u0648\u0632",
       "published": "2026-12-17T10:00:00+00:00",
-      "score": 7.72,
+      "score": 7.53,
       "tags": [
         "closure"
       ]
@@ -53,7 +43,7 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXpoYXZiZVJxbld6dmJEVGg1TVViSmRJRm9wUnc2X1FkWE10dGFlQk5vbldmdEt4UllfYWNLMnFCX3ZrQUhVZWo3OEFQVVdnLXRYWGd5SjdBSWhqWjF1aDlwM3BwczVFVnFoVF9PVW5BNlJYMnRqcnUxaHRmVlNkRmJTcjhPMWprSUs5LTEyYUlvUEh1?oc=5",
       "source": "Mehr News Agency",
       "published": "2026-12-17T06:48:00+00:00",
-      "score": 7.57,
+      "score": 7.38,
       "tags": [
         "closure"
       ]
@@ -63,10 +53,20 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTBhSFEyVllFeGdtWHhlVE1tSUhJMWxGSUJsUjAzZmxRUDJ6aEZRcmt2U2VaZy1OM2xRckc5ODMwUmJjdkJiVllLOXhnMXc1OTRTSXZ1R0RVZzZDSjJ1aGhXMGw2S1hDWWNBc0o0bm9VdkRNZEdoRkNpMjVVQUR3NkQtemVXUnVtd1RrSUcxUW5QV2RVWFoyR3pSM25kcUxvTXdaYkdtTjlmZw?oc=5",
       "source": "The Times of Israel",
       "published": "2026-12-16T07:19:54+00:00",
-      "score": 7.35,
+      "score": 7.13,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHFsazRkVGE0ZnRLZFhDMXJIU3RmU2tuZ1U4TnRHQ2hHbVVLOE4xSm1BRFNIQllTUXZNQV9odnFCQkpCeGt0Q3BmbmtaTlZUS2dWVkRPSUF5U3ZLSTRtOWNpTXhDRmVXWkhKM3FISlR0Q1JybEdGWE5yUVJwdDBVdTQ2YVAzbFItUkJuSDF2cktuT2J3dms3RXlKcm13alBmUEtic2REbFA1QldaZDg1TkRESlhmUzdPVFp3YVJsdGdzTXNCUkJZ?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-18T19:56:51+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -104,7 +104,7 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVEJPRHNKMlA2c3FiWVlZa0ljOTdtUVltMkdhSWgzZXJNbnBLRE1NejRiS1VONXBxejFEcXF3Qkxfc0hQUjE1NUpIMU1jYnNWQ0pDMHN6MWFpeE9BRWdlMGx6TGluMi13N2VKYTZtLTdZMzZ3aHYtdVlBM0VWcDV1c1JHclNKNVZ6S21FZVVzakNfSGNnQWdtQnpIYUR4amxNYndTTVVGRFF6X18tZkZrNUo4QlNtTmc?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-17T18:01:15+00:00",
-      "score": 6.0,
+      "score": 5.91,
       "tags": [
         "closure"
       ]
@@ -114,7 +114,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1BrRGduM3paOWtpeVZ1ZDhpakkxdDdLQXBLQjFhMzMtRGRXeGJVV1ItNWlBLThzYmNfLU5Zc3I3aFJjMVgxa1RzRW5yNXhvbkhDSXBMTWtIM3lCdUItZHFnbTBicC1EUE1Tek5vNHRkSU1xUmxDWEl5V0MtZU9YXy12U3NJOFlVandEY200ZTg5QWxxbThmSV9n?oc=5",
       "source": "\u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
       "published": "2026-12-17T11:17:52+00:00",
-      "score": 5.83,
+      "score": 5.69,
       "tags": [
         "closure"
       ]
@@ -124,14 +124,14 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSE5DOFV4cmYwYXpkZE5VdEU4NUpsZkF4NkgtQ2hfNUdnR051Mkl6VlFtR2FONzZjcTgtbEU4d0tMT1lQdlVEeXVjMzN1NGladHc4dW85bzRYdEhzN1FPV3ZNMnBENC1QVmJqdTQyZ0twUTByck5rNVFQRkpjWUdGT2EwV3RTeWt1ZWotWkJOSFZheUpRal8zQnRMTWVkWngxWFZHdWh3T3ZjSVNhYUI4MEdUY0szZ1hSd1NKU21zd3ZqalE?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-17T10:48:19+00:00",
-      "score": 5.81,
+      "score": 5.67,
       "tags": [
         "closure"
       ]
     }
   ],
   "brent": {
-    "price": 88.04,
-    "change_pct": 0.38
+    "price": 88.05,
+    "change_pct": 0.39
   }
 }
