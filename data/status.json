@@ -1,17 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 304.8,
-  "closure_signals": 16,
+  "tension_index": 285.0,
+  "closure_signals": 15,
   "articles_scanned": 213,
-  "updated": "2026-12-17T23:44:14.103376+00:00",
+  "updated": "2026-12-18T03:31:41.149563+00:00",
   "headlines": [
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-16T22:33:03+00:00",
-      "score": 9.93,
+      "score": 9.72,
       "tags": [
         "closure"
       ]
@@ -22,17 +22,6 @@
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-17T20:40:09+00:00",
       "score": 9.0,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
-    {
-      "title": "Iran\u2019s navy says tanker struck naval mine in Strait of Hormuz - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTBhSFEyVllFeGdtWHhlVE1tSUhJMWxGSUJsUjAzZmxRUDJ6aEZRcmt2U2VaZy1OM2xRckc5ODMwUmJjdkJiVllLOXhnMXc1OTRTSXZ1R0RVZzZDSjJ1aGhXMGw2S1hDWWNBc0o0bm9VdkRNZEdoRkNpMjVVQUR3NkQtemVXUnVtd1RrSUcxUW5QV2RVWFoyR3pSM25kcUxvTXdaYkdtTjlmZw?oc=5",
-      "source": "The Times of Israel",
-      "published": "2026-12-16T07:19:54+00:00",
-      "score": 8.18,
       "tags": [
         "closure",
         "tension"
@@ -56,6 +45,17 @@
       "score": 8.0,
       "tags": [
         "closure"
+      ]
+    },
+    {
+      "title": "Iran\u2019s navy says tanker struck naval mine in Strait of Hormuz - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTBhSFEyVllFeGdtWHhlVE1tSUhJMWxGSUJsUjAzZmxRUDJ6aEZRcmt2U2VaZy1OM2xRckc5ODMwUmJjdkJiVllLOXhnMXc1OTRTSXZ1R0RVZzZDSjJ1aGhXMGw2S1hDWWNBc0o0bm9VdkRNZEdoRkNpMjVVQUR3NkQtemVXUnVtd1RrSUcxUW5QV2RVWFoyR3pSM25kcUxvTXdaYkdtTjlmZw?oc=5",
+      "source": "The Times of Israel",
+      "published": "2026-12-16T07:19:54+00:00",
+      "score": 7.99,
+      "tags": [
+        "closure",
+        "tension"
       ]
     },
     {
@@ -130,7 +130,7 @@
     }
   ],
   "brent": {
-    "price": 87.21,
-    "change_pct": -0.57
+    "price": 87.6,
+    "change_pct": -0.13
   }
 }
