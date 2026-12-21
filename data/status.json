@@ -1,17 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 266.3,
-  "closure_signals": 21,
-  "articles_scanned": 210,
-  "updated": "2026-12-21T06:42:46.537168+00:00",
+  "tension_index": 246.8,
+  "closure_signals": 15,
+  "articles_scanned": 212,
+  "updated": "2026-12-21T16:29:42.359732+00:00",
   "headlines": [
     {
       "title": "Why is Strait of Hormuz closed again? Here's what Iran authorities are saying - The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDVkbzUxc1pjX01wYXk5ZjViVUE5QVcxenVnMHR2X2dYTUVJN0VVNGFmZGhENWZDcHVPLVliSllYNC1UaGxSMjZnSnRnc0Z5dF9USUZJbXpsaERSTDFsX0xEWUxPSUNzRm1zMzJMTGdpVTVxTGFrcTVMb2dxcXpxeFRHU1ZpUmJORTBvdE1sdnI5REZmTFp1RUtIS1E0LU9EUlprQldtX1hsSXN5OTlxTFdIdXVQVDJzQ0xtZWNIV1kzeENXbXg2RzM0a201OXdQSkNDX9IB2gFBVV95cUxNVHVZSkhfOXBabzZESmVKcXo1ckJvdmZJMHpHSC1oWUcwSko1Tm5QMFFvTjN4aVd2SHNYaEVIbjc1UUNHNE1RdG1Fb3JXZGFNYThCaXduR1ZUSExZVzI5aHhGaFhIY0Q1TThXR1g2TEdTLVFYRnJzQ2o0QkszZmVVVkt3TnV6dUg4TUpHcDlHbWFuVWwxVVRSQWpIOFppXzN1MXFSLUdZb0pyaHpnd094d2NQd0lONExISGtQbkRTT1p2RWxfRmVzOHpqYjNuOFpPeXhJZ1pFOEEzUQ?oc=5",
       "source": "The Economic Times",
       "published": "2026-12-19T20:58:09+00:00",
-      "score": 9.46,
+      "score": 8.92,
       "tags": [
         "closure"
       ]
@@ -21,18 +21,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1EMU5kYzVlaDltaXlYYkdzX0syNkp6M29KTVVoNGY0NkxvLWtYdV9TODlta2FMWWo1ajVPX1hyakFxNktweXlhRl81STVuTWx1Qkt5Qm91RGdISGl3V251dGUyejV6dklpMHJ4Y25tZ0d4WFVYc281dEs2aXBLRUJFQUdVc2V2NVptMHFud2prUHNhV08yVw?oc=5",
       "source": "Mena FN",
       "published": "2026-12-20T11:33:23+00:00",
-      "score": 9.0,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
-    {
-      "title": "Iran temporarily closes Strait of Hormuz amid severe weather warnings - Operativ M\u0259lumat M\u0259rk\u0259zi",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEpBQzdEeFlXQXExT3kyZlFlOU1YVW5ER25kTXJac0twcE5taWpYaWRsSEJCZm5ITUs4bTFjdDI5bGRKdkp1bUhpNFVMQXp6OWZJWjdwdEUwLUZlempXVHZ6YVVpLU1pS3Nwd2ZWbEdwNjA1Ym5BeENlcHY5ZXIzYzU4aGQ5dFVCQTdsQXJoYkNQZTA0Q1BUS0NVTHdyUjFqc2dHRjB3ZXQ?oc=5",
-      "source": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-      "published": "2026-12-19T13:53:13+00:00",
-      "score": 8.16,
+      "score": 8.75,
       "tags": [
         "closure",
         "tension"
@@ -43,20 +32,10 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU1ZLMFZPa3pscWhvcXY5WVRKVnBFT01WSEpjTFdnNWl0ekwyb0JzYWo5RFlsbnNCSURVdFF3UWY0RDBnUVB5VmdnVHRxZk1GQmtuejNxQ2MzcG16RHo4WTNVXzZrc2F0bEFkcmxOOVZBVTl2MXJqYnlaZ0dzQ2dta1JNWnZ2Y0hSTWdmd3E2RTJnOXI2UFR3Y1p1bDhIT0tQT211N3NqdU1BcUhkd3VnbA?oc=5",
       "source": "India News Network",
       "published": "2026-12-19T08:31:22+00:00",
-      "score": 7.89,
+      "score": 7.4,
       "tags": [
         "closure",
         "tension"
-      ]
-    },
-    {
-      "title": "Iran closes Strait of Hormuz temporarily over storms | Middle East News - Yeni Safak English",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeF9kYkZQN2dSTGJ3T0pUNkt2TVBUZERwUnd6QWlaS1JaUVVNZy0zR0RrY0Z0X3FyNnV4N01NcEFnenUyOU1IcVp4MEZYV0tlclVUMFJPREN0czZwM29FaGxjUHlGZHVwMTlBN085R2VRMy1tWDlJajdvamlGRWxtVmt5QmJKNy1jeUQySXhyRFdfenV3ekE?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-12-19T20:15:08+00:00",
-      "score": 7.54,
-      "tags": [
-        "closure"
       ]
     },
     {
@@ -64,7 +43,7 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUlRiY1hZODlrcnI5YTAzc2hpM1c1bXFpa0UyN1hlWlZtb2wxTjdTYjdCaDNIdW1iR3drdEIwS0s5SXU1M01JUHlUZGdFaF9aOUpZUllsdlJydGFwZWFERGoteHFnbmFrcnp2Y3M4LWx0UzdlYVhnZXQxLWpvQ2dCQWs0TQ?oc=5",
       "source": "WANA News Agency",
       "published": "2026-12-18T22:42:01+00:00",
-      "score": 7.4,
+      "score": 6.91,
       "tags": [
         "closure",
         "tension"
@@ -75,17 +54,17 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmRPSUdHSG0wOVR1d2FuQ1ZMcjFpRzFiY2NtOW9HYmF4QUd2X3VrNkNGTVEtajlmYlB0eU04T193UEktdnhVQmdySlA4YnZOSG11RzZPZjlHUWg2QWlqSXpQbm5GNTNiTkRZNC1NWnd1VlBJenVENnRTcnFveWp3M055ODhCMDhMSTAwWUd0aEZMT1lnbUkzd1BJM2x0QkJXcWd2MmRuaU41T244ejBIbnJB?oc=5",
       "source": "UA.NEWS",
       "published": "2026-12-19T14:05:43+00:00",
-      "score": 7.26,
+      "score": 6.83,
       "tags": [
         "closure"
       ]
     },
     {
       "title": "Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNHNuUlZtMmZrQXlFR2JYMGdzRXpHUFFDY181SnJxdi1zeFpDekJLYVEyU19yWmJTUHVfWGZiMGxFMEtLdkxObUYzazV6OTNPeG00T2lXeFZGc2owYnM3bl9iSHFVN2FGbjlMTlVBUkZmTkc4STFNQ3p3RXE0aE5tZ0ZFVmZtd3hrSXYwcGxXaWUtdTh1YVNNWFFOSWxMZGhYdURuVldxTUZIcWVEUmY0OVUwemZJSFhnTVFsUzR0SUQ5UEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0xob0dpTEY4NjdwMTZ4b011NENzVHJJRTh5VmpfVWIzcHlqZUtBSHBWRkt2bTA1Rl9IQk92emlYcFVBaGFZWjNJb2Uybk9Tc2g1Q2F2NlE1WW5LMC1xNnVlUDUyV0dDYXhCMmFSOWRXT2duY2xhNmJWSGUzYUlOX2I3V1I1Wk9lS3hidDFhLVpnWllxVEYtTVF3NTZOQVMwOUJrcFB6WHFZeXV6WGpycjhYR1AyQ0hZNzNnbzJR?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-19T13:50:31+00:00",
-      "score": 7.25,
+      "score": 6.82,
       "tags": [
         "closure"
       ]
@@ -95,20 +74,9 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE42Y0FZdEtIYTdNNDM2NlFtbjZmdUllZHUta1dOZ21HYTFnY2FTZzdKUlM4V214Ui1GTk9QX1R1ZC02MXBERW9BUFA3UUZzanZpaVFtUTN4YXpvcjB3dWxmUWZHX19ZUUswS3FaendKdjhBb3ZwNVRYT252VEp6ZldyUzNTQ1gycEp6ZGZQSHJqOXQwck9EZlA3OWZSZTV2TDFhUEducHZsRXhCcUdFR0tHTQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-18T22:40:14+00:00",
-      "score": 6.58,
+      "score": 6.14,
       "tags": [
         "closure"
-      ]
-    },
-    {
-      "title": "Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXUtMGxpTFc1QURpQU1Xel9QcEVycWlHU2ZhSGdOOHM1dmdnc1pQdmlPSXhlZVZLWXRQdlFaSGJlcmFMMlE0ZHVYSC1PVEJDMFMxUmI3aUdFLThZX18xMlRlbW5ZUTRfc0lQcXdJS0JBdGthNzd4aUIzdVdUQmloU3NVdzVfMzMzWU5rc25EYTNWTGVsRHVTaEtUczNMbmZORTlrcmR5a0hycTBhV2Y0M1luLTkyUUQzdWpwZVpXbw?oc=5",
-      "source": "Anadolu Ajans\u0131",
-      "published": "2026-12-17T20:40:09+00:00",
-      "score": 6.1,
-      "tags": [
-        "closure",
-        "tension"
       ]
     },
     {
@@ -130,10 +98,40 @@
       "tags": [
         "closure"
       ]
+    },
+    {
+      "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-21T00:35:48+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran releases video of IRGC laying mines in Strait of Hormuz - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWQwV251NFdIVlVjRU5tREwybzlrREl2X09ub29MSWFoSWFFdUE3dC1RTVlTdnpzQjFvS3NldFQwNmdzRTNSblM0NG1oam9hTF9MQzY4VEh2OF9VTllNUEp1a3AyMDRlYU85UU1BTzExbXQ2SjhCMG9HWnl3QVdCSVpaWm9DZ1U?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-20T23:11:25+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ0dmWUwwd3BwNlI2aGxTMmliY2RicTUzRks2LWZzLU5vdjFTc1J3RGtleTYtQThDSjRlTS1qRlE1djc0SklzcnRDUTNBZTBYOG9lY3JIcHNQWmVURmdpLW55VURzbTJvODRwUHFXOGhJYmZ2cUtKYUp3ckxURncxYVhQVVpQQlh6N3FxZ3ZjOEFqN2pwOEtTSTZ4Zm16YUpWeGtHeXhsTWZKZ0g4Mm54VHZ1NnpKU1lKLVZZTWJxR1AwRElweXJsd0JmLW5Gc281d1o3QWlPcw?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-20T21:36:25+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
     }
   ],
   "brent": {
-    "price": 87.78,
-    "change_pct": -0.02
+    "price": 87.87,
+    "change_pct": 0.08
   }
 }
