@@ -1,10 +1,10 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 259.2,
-  "closure_signals": 20,
-  "articles_scanned": 208,
-  "updated": "2026-12-22T11:54:30.027572+00:00",
+  "tension_index": 268.1,
+  "closure_signals": 22,
+  "articles_scanned": 215,
+  "updated": "2026-12-22T18:36:39.593265+00:00",
   "headlines": [
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
@@ -28,13 +28,34 @@
       ]
     },
     {
+      "title": "2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy - Arab News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkVtckpndHo0S2VpVmV1eFlmNGUwZXRRVmFXNTM0LVdYa1hBMVg5Y0ZLM1BvbnVpTG14SGpsNl81b3Rvek1mX2VJWjZVd1FXdXhEaWwwanlHcmdMVkFwNzhpc1ZkZ0x5aktPdEJUTmhjdHoyYTVLRFlTbjNpd0FpUlFyNXJUZmNVLXFhWXkxNlFBUF81aE5fUXlqMFlxSkhKVEdrSWV0RGw4SU9wMHM4ZDlIN2otY3NoVGVFVkExbkc1RXE2SEJ2Tw?oc=5",
+      "source": "Arab News",
+      "published": "2026-12-22T18:26:34+00:00",
+      "score": 8.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
       "title": "Why is Strait of Hormuz closed again? Here's what Iran authorities are saying - The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDVkbzUxc1pjX01wYXk5ZjViVUE5QVcxenVnMHR2X2dYTUVJN0VVNGFmZGhENWZDcHVPLVliSllYNC1UaGxSMjZnSnRnc0Z5dF9USUZJbXpsaERSTDFsX0xEWUxPSUNzRm1zMzJMTGdpVTVxTGFrcTVMb2dxcXpxeFRHU1ZpUmJORTBvdE1sdnI5REZmTFp1RUtIS1E0LU9EUlprQldtX1hsSXN5OTlxTFdIdXVQVDJzQ0xtZWNIV1kzeENXbXg2RzM0a201OXdQSkNDX9IB2gFBVV95cUxNVHVZSkhfOXBabzZESmVKcXo1ckJvdmZJMHpHSC1oWUcwSko1Tm5QMFFvTjN4aVd2SHNYaEVIbjc1UUNHNE1RdG1Fb3JXZGFNYThCaXduR1ZUSExZVzI5aHhGaFhIY0Q1TThXR1g2TEdTLVFYRnJzQ2o0QkszZmVVVkt3TnV6dUg4TUpHcDlHbWFuVWwxVVRSQWpIOFppXzN1MXFSLUdZb0pyaHpnd094d2NQd0lONExISGtQbkRTT1p2RWxfRmVzOHpqYjNuOFpPeXhJZ1pFOEEzUQ?oc=5",
       "source": "The Economic Times",
       "published": "2026-12-19T20:58:09+00:00",
-      "score": 7.84,
+      "score": 7.46,
       "tags": [
         "closure"
+      ]
+    },
+    {
+      "title": "Iran temporarily closes Strait of Hormuz amid severe weather warnings - Operativ M\u0259lumat M\u0259rk\u0259zi",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEpBQzdEeFlXQXExT3kyZlFlOU1YVW5ER25kTXJac0twcE5taWpYaWRsSEJCZm5ITUs4bTFjdDI5bGRKdkp1bUhpNFVMQXp6OWZJWjdwdEUwLUZlempXVHZ6YVVpLU1pS3Nwd2ZWbEdwNjA1Ym5BeENlcHY5ZXIzYzU4aGQ5dFVCQTdsQXJoYkNQZTA0Q1BUS0NVTHdyUjFqc2dHRjB3ZXQ?oc=5",
+      "source": "Operativ M\u0259lumat M\u0259rk\u0259zi",
+      "published": "2026-12-19T13:53:13+00:00",
+      "score": 6.36,
+      "tags": [
+        "closure",
+        "tension"
       ]
     },
     {
@@ -42,20 +63,10 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU1ZLMFZPa3pscWhvcXY5WVRKVnBFT01WSEpjTFdnNWl0ekwyb0JzYWo5RFlsbnNCSURVdFF3UWY0RDBnUVB5VmdnVHRxZk1GQmtuejNxQ2MzcG16RHo4WTNVXzZrc2F0bEFkcmxOOVZBVTl2MXJqYnlaZ0dzQ2dta1JNWnZ2Y0hSTWdmd3E2RTJnOXI2UFR3Y1p1bDhIT0tQT211N3NqdU1BcUhkd3VnbA?oc=5",
       "source": "India News Network",
       "published": "2026-12-19T08:31:22+00:00",
-      "score": 6.43,
+      "score": 6.1,
       "tags": [
         "closure",
         "tension"
-      ]
-    },
-    {
-      "title": "Iran closes Strait of Hormuz temporarily over storms | Middle East News - Yeni Safak English",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeF9kYkZQN2dSTGJ3T0pUNkt2TVBUZERwUnd6QWlaS1JaUVVNZy0zR0RrY0Z0X3FyNnV4N01NcEFnenUyOU1IcVp4MEZYV0tlclVUMFJPREN0czZwM29FaGxjUHlGZHVwMTlBN085R2VRMy1tWDlJajdvamlGRWxtVmt5QmJKNy1jeUQySXhyRFdfenV3ekE?oc=5",
-      "source": "Yeni Safak English",
-      "published": "2026-12-19T20:15:08+00:00",
-      "score": 6.24,
-      "tags": [
-        "closure"
       ]
     },
     {
@@ -117,20 +128,10 @@
       "tags": [
         "closure"
       ]
-    },
-    {
-      "title": "Fire on an oil tanker east of the Strait of Hormuz after hitting a naval mine - Newsquawk",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbE14SjR6ZUhud1pic2NvSUhITnlISWtQSlNSckJaRDNZS1pYVWh1cl9HQUYxZVFQTmZkY1M3c1A2MnFibWVKVDZDalUxMFRGZkwyT3QyX3VnSTgzVzc4Y2JGckZNb1hIamNpQWJteGhsVkJTSnBiSV9tendTd1c4QmMxZ0FTV0lpX05ERU9VdmhVcmRGVGlrQlhROUVaR1hkTjRjVUttdWZyUktfc2FrbDR3?oc=5",
-      "source": "Newsquawk",
-      "published": "2026-12-21T15:50:06+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
     }
   ],
   "brent": {
-    "price": 89.71,
-    "change_pct": 1.26
+    "price": 91.15,
+    "change_pct": 2.89
   }
 }
