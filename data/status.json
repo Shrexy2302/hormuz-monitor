@@ -1,17 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 239.5,
-  "closure_signals": 17,
-  "articles_scanned": 209,
-  "updated": "2026-12-23T11:42:35.309741+00:00",
+  "tension_index": 244.2,
+  "closure_signals": 16,
+  "articles_scanned": 207,
+  "updated": "2026-12-23T18:31:04.379668+00:00",
   "headlines": [
     {
       "title": "Third tanker mine strike near Strait of Hormuz in a week keeps oil near $91, pushes 10-year yield above 5% - CEO Economy",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWxzUnpHaXVad3hzSFdRbnExZWZTWmo1ZWh5SXhUY2JVTlVINHFXcTZBaGZEUVlhUHVfSk9ZMFdOa3psVURDcWEyRFZJLTNCVGlhLU9MSFNjT1VURUZ4ZUM3WVg0amhYM0pVM09JaDFkcXF1eWo0aVdvR2QzMDQ0cTFNSzlSb0lxLVlvWjBpNEI2NTI1c2lvMG96ZDdVV1BEdnZn?oc=5",
       "source": "CEO Economy",
       "published": "2026-12-22T00:54:20+00:00",
-      "score": 8.46,
+      "score": 8.12,
       "tags": [
         "closure",
         "tension"
@@ -32,14 +32,34 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDVkbzUxc1pjX01wYXk5ZjViVUE5QVcxenVnMHR2X2dYTUVJN0VVNGFmZGhENWZDcHVPLVliSllYNC1UaGxSMjZnSnRnc0Z5dF9USUZJbXpsaERSTDFsX0xEWUxPSUNzRm1zMzJMTGdpVTVxTGFrcTVMb2dxcXpxeFRHU1ZpUmJORTBvdE1sdnI5REZmTFp1RUtIS1E0LU9EUlprQldtX1hsSXN5OTlxTFdIdXVQVDJzQ0xtZWNIV1kzeENXbXg2RzM0a201OXdQSkNDX9IB2gFBVV95cUxNVHVZSkhfOXBabzZESmVKcXo1ckJvdmZJMHpHSC1oWUcwSko1Tm5QMFFvTjN4aVd2SHNYaEVIbjc1UUNHNE1RdG1Fb3JXZGFNYThCaXduR1ZUSExZVzI5aHhGaFhIY0Q1TThXR1g2TEdTLVFYRnJzQ2o0QkszZmVVVkt3TnV6dUg4TUpHcDlHbWFuVWwxVVRSQWpIOFppXzN1MXFSLUdZb0pyaHpnd094d2NQd0lONExISGtQbkRTT1p2RWxfRmVzOHpqYjNuOFpPeXhJZ1pFOEEzUQ?oc=5",
       "source": "The Economic Times",
       "published": "2026-12-19T20:58:09+00:00",
-      "score": 6.51,
+      "score": 6.14,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran says 2 more oil tankers hit mines in Strait of Hormuz - Anadolu Ajans\u0131",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkcwVE5tQzRhOEEwNWhJN2xwVEdPb0NkODQwQndfN0VxalZYZi1rLXdxRFZsRTROaWNocVJGOXZXRUs0Z0NBdHlvRnpJdW11OXBpbVJqaG5fazZMNG5IT3E2Wnlza19NSHhtUjkzWjExQV92bnVyallQaElDd25jdUtJWkZuV0E3R05oTGhnN2ZnUkVWb1RuOGlGVXA5VmFFV193U2VR?oc=5",
+      "source": "Anadolu Ajans\u0131",
+      "published": "2026-12-23T18:15:46+00:00",
+      "score": 6.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "2 oil tankers explode after hitting mines in Strait of Hormuz, Iran says - T\u00fcrkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTnZpQmZGMi0zMWttSTBvTkZCNUVqSnBMOTZjbjA1RnpyTDhvZWZYdzNlOXY2dVlmaDlqeWlXdTVQX2s3d05PU3U1R3V0NFFudVZJazR5eGNUeGIzbGtnbWtvMWlPcWpHV2xPWEo4Vk02anh2b0x6cmdWdXpuVnd6ZW1qWm42MWVaZ21TTmxsVkdnNXlRVTZTd1oxOGV4Z3I0REJXblF6bXNfaHcxT3BlUnpBVkJkZw?oc=5",
+      "source": "T\u00fcrkiye Today",
+      "published": "2026-12-23T12:24:35+00:00",
+      "score": 6.0,
       "tags": [
         "closure"
       ]
     },
     {
       "title": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz - Anadolu Ajans\u0131",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHhCaFIwanZGdkVwdjBPV1g2QUJGaFptbjJHbjVXQ25fVTdZblh2SWthVG1kOUJETVN4RGtmWFdEMU1pTnpKcF9PZ2laWDBwMzZ6bDZ6VlpXMndBTUxqbGxadE1YRW9XbUJ3blRKb3k0dG10QkZ3WHlyVmt2NVVTZFVIYUdwU0V2MjB0V0pramh4R0hhTTRaZlNFQ3BRWUR3ampReHdweVBlUC1DQnVTN3JfUVVzdTRDeDc5Z0J3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGpXVDlvLVp4Z0M5XzB3VDlhSjd5b3BCeEpfRFJQV0Q3RWttWTUtOWZWY19VNkh6enlSTEhCX29HbjBmMFFDelZ0cWl2TGVKSEVVLTJyd05EWUJpWDl4MFpKdFB5TmtlRHVLV3M1YVJfME5DYnlyVnMyd09Jb0VLcW5ScXZZQzd3anozWlpkLVpfWXBqZHFtY0tvWjg2Uk5GNkowLTRMNGNwMFJCbEFrNGQ1eFl5UQ?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-23T08:44:04+00:00",
       "score": 6.0,
@@ -82,7 +102,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZElwYnN5SWcxQzF4bVVvMGoxdElGamxWT195NENndUVmRzA1ODQ2dFMzeWxEY0ppTS1neTR4ak9xWjJRNnRLdXVnZjBJQ2ZPLTlNTy1zZWJMQ1dEbDZXdkNObTJZXy1CbF9iX1hkZDZyUnVDREJNRE1WTUcwNWVLdV9CX2Q5cmpKMUdPX3hndlJlYm5ZVElnSm5sbXJYaDgwa19UaWJEdGg4bzFYalk5bFd1UXcydEtNVmFhRHRyNDlOdzg?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-22T07:40:04+00:00",
-      "score": 5.87,
+      "score": 5.64,
       "tags": [
         "closure"
       ]
@@ -92,20 +112,9 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSFdjakVLTkRRLWUybXVNakdtUEl2bFltQmRYTmQyVGtiUkZhWjIxVWl2bFZCbVFWN2JWbXpGVENaMEoteVVfbXo1b0w2OV83cVdwNFNMM1BPazljeWJYcExKdE1vVDd5OEdVZGJwYjZ6VVVpcUxHZWVUckRONDBXZ2gya1FZRVRWamkyN3EwNjllWWYwenlrVm93bVVkdXRsb052SUZLR2RKNTZRZHJKVy1oWW5wM244VUhFNGtzUThjZWhNcFNGdnNhVXNCS3c?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-21T22:36:51+00:00",
-      "score": 5.56,
+      "score": 5.34,
       "tags": [
         "closure"
-      ]
-    },
-    {
-      "title": "Iran temporarily closes Strait of Hormuz amid severe weather warnings - Operativ M\u0259lumat M\u0259rk\u0259zi",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEpBQzdEeFlXQXExT3kyZlFlOU1YVW5ER25kTXJac0twcE5taWpYaWRsSEJCZm5ITUs4bTFjdDI5bGRKdkp1bUhpNFVMQXp6OWZJWjdwdEUwLUZlempXVHZ6YVVpLU1pS3Nwd2ZWbEdwNjA1Ym5BeENlcHY5ZXIzYzU4aGQ5dFVCQTdsQXJoYkNQZTA0Q1BUS0NVTHdyUjFqc2dHRjB3ZXQ?oc=5",
-      "source": "Operativ M\u0259lumat M\u0259rk\u0259zi",
-      "published": "2026-12-19T13:53:13+00:00",
-      "score": 5.51,
-      "tags": [
-        "closure",
-        "tension"
       ]
     },
     {
@@ -113,24 +122,14 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYldsR3pIZ0pyb1JqeW1ra19ELXhUdkRFM0VkU1NRWkN3cXhLd2JwLThGUWdnNkNLWUtEbzB2cEMxaDEyRHJLci15SmFOdi1pcG9qQ0VHVDZvRUZ3V0NSNGVBTlg1a0tpRC1zbVIyZ2Z6TUk3TEdySEYtdkc4TmJfeTRsRmc1S1JJSGJsTXZMWW42M0o5XzdYMjB2QVJuSV90MkVNYlhldDI2T0lwd0JB?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-21T20:44:19+00:00",
-      "score": 5.5,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Tanker Catches Fire After Striking Naval Mine in Eastern Strait of Hormuz - WANA News Agency",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWEEwckZhZmk2QjNLTm1mZnNQdEM0S0hpV2hDQnlHYzBETFdhWDdFQUxTbGRlTUhqRVdnaEZJdG5VYU80cERENUZJSVViNWdQUDNlODVWZ1RuNUFZU3NjMG91bVEwdTNiT0RaWFl6WFk0cHVuaE9iSERRb3dvaDVjZkpvWjNMdWt0VUtkZ0oteWdsdUxmdUtvUg?oc=5",
-      "source": "WANA News Agency",
-      "published": "2026-12-21T20:26:05+00:00",
-      "score": 5.49,
+      "score": 5.27,
       "tags": [
         "closure"
       ]
     }
   ],
   "brent": {
-    "price": 88.34,
-    "change_pct": -3.28
+    "price": 88.53,
+    "change_pct": -3.08
   }
 }
