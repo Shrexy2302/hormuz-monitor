@@ -1,17 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 253.7,
-  "closure_signals": 17,
+  "tension_index": 252.9,
+  "closure_signals": 14,
   "articles_scanned": 205,
-  "updated": "2026-12-23T23:37:08.977623+00:00",
+  "updated": "2026-12-24T04:28:23.496885+00:00",
   "headlines": [
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-21T19:12:53+00:00",
-      "score": 8.42,
+      "score": 8.15,
       "tags": [
         "closure"
       ]
@@ -21,7 +21,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWxzUnpHaXVad3hzSFdRbnExZWZTWmo1ZWh5SXhUY2JVTlVINHFXcTZBaGZEUVlhUHVfSk9ZMFdOa3psVURDcWEyRFZJLTNCVGlhLU9MSFNjT1VURUZ4ZUM3WVg0amhYM0pVM09JaDFkcXF1eWo0aVdvR2QzMDQ0cTFNSzlSb0lxLVlvWjBpNEI2NTI1c2lvMG96ZDdVV1BEdnZn?oc=5",
       "source": "CEO Economy",
       "published": "2026-12-22T00:54:20+00:00",
-      "score": 7.86,
+      "score": 7.62,
       "tags": [
         "closure",
         "tension"
@@ -32,7 +32,7 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkVtckpndHo0S2VpVmV1eFlmNGUwZXRRVmFXNTM0LVdYa1hBMVg5Y0ZLM1BvbnVpTG14SGpsNl81b3Rvek1mX2VJWjZVd1FXdXhEaWwwanlHcmdMVkFwNzhpc1ZkZ0x5aktPdEJUTmhjdHoyYTVLRFlTbjNpd0FpUlFyNXJUZmNVLXFhWXkxNlFBUF81aE5fUXlqMFlxSkhKVEdrSWV0RGw4SU9wMHM4ZDlIN2otY3NoVGVFVkExbkc1RXE2SEJ2Tw?oc=5",
       "source": "Arab News",
       "published": "2026-12-22T18:26:34+00:00",
-      "score": 7.77,
+      "score": 7.55,
       "tags": [
         "closure"
       ]
@@ -102,7 +102,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWlgtMkkxSXVhdFVKUzluV0JEcVRPRmFaMlNjMXYzSjRiR2sxWGpuQ2tOR2ljTEhLWFo0TlFfX051aFp5OUNWYk5QM01KZkdZLXRNTWJtNnVtdjlUejBpQk82NjBPWEZseE50ZDhwM3dZTG1Held6Yjk1TG5KdlV0RlNJN0lzQkQzd0tyR01sWVM2V255bWVMb29KOVRpcE1MSWI2ZDJCNER2STQwMEZ2Nml4ZWNCbHNienNpdUFJYUpzRHp6MkI3Z3ZYbElZLVN1cTZZMkV3?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-22T23:53:33+00:00",
-      "score": 6.0,
+      "score": 5.85,
       "tags": [
         "closure"
       ]
@@ -112,7 +112,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDVkbzUxc1pjX01wYXk5ZjViVUE5QVcxenVnMHR2X2dYTUVJN0VVNGFmZGhENWZDcHVPLVliSllYNC1UaGxSMjZnSnRnc0Z5dF9USUZJbXpsaERSTDFsX0xEWUxPSUNzRm1zMzJMTGdpVTVxTGFrcTVMb2dxcXpxeFRHU1ZpUmJORTBvdE1sdnI5REZmTFp1RUtIS1E0LU9EUlprQldtX1hsSXN5OTlxTFdIdXVQVDJzQ0xtZWNIV1kzeENXbXg2RzM0a201OXdQSkNDX9IB2gFBVV95cUxNVHVZSkhfOXBabzZESmVKcXo1ckJvdmZJMHpHSC1oWUcwSko1Tm5QMFFvTjN4aVd2SHNYaEVIbjc1UUNHNE1RdG1Fb3JXZGFNYThCaXduR1ZUSExZVzI5aHhGaFhIY0Q1TThXR1g2TEdTLVFYRnJzQ2o0QkszZmVVVkt3TnV6dUg4TUpHcDlHbWFuVWwxVVRSQWpIOFppXzN1MXFSLUdZb0pyaHpnd094d2NQd0lONExISGtQbkRTT1p2RWxfRmVzOHpqYjNuOFpPeXhJZ1pFOEEzUQ?oc=5",
       "source": "The Economic Times",
       "published": "2026-12-19T20:58:09+00:00",
-      "score": 5.85,
+      "score": 5.58,
       "tags": [
         "closure"
       ]
@@ -122,14 +122,14 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DM2xfbFZBTXI4ZnljelhMQkh1WUQ3VkdLV1BzMktTRWsyd0Zqb3piRzY1VWIzMnBjMmdWUFNsR2hNdmFWeUNnV0ZnbFlTSDRyS2pBOA?oc=5",
       "source": "AzerNews",
       "published": "2026-12-22T09:33:41+00:00",
-      "score": 5.53,
+      "score": 5.37,
       "tags": [
         "closure"
       ]
     }
   ],
   "brent": {
-    "price": 88.35,
-    "change_pct": -0.11
+    "price": 87.95,
+    "change_pct": -0.57
   }
 }
