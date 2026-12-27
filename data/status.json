@@ -1,10 +1,10 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 263.6,
-  "closure_signals": 23,
+  "tension_index": 259.8,
+  "closure_signals": 22,
   "articles_scanned": 223,
-  "updated": "2026-12-27T16:45:15.882045+00:00",
+  "updated": "2026-12-27T21:13:16.611194+00:00",
   "headlines": [
     {
       "title": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran - T\u00fcrkiye Today",
@@ -22,7 +22,7 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
       "source": "Tehran Times",
       "published": "2026-12-26T18:28:31+00:00",
-      "score": 9.0,
+      "score": 8.86,
       "tags": [
         "closure",
         "tension"
@@ -33,7 +33,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWRJSmNDWC1fU3RrV2szUGpWUEItV1VXNjhBTGl4WDV3N2JpMkczeDd4TUZiWnpIYkpVNnNHdzhBRHpsUUlzcGZNUDR0dVZFY2ktRlRNODQwUnR2cVM3M0Mxdm1jR2dENkxVWTVBZkQ1OGdvMVBsZmIzeEFwazRfbTVTMXZrOW1OVEZUMFpxUU9EU1F1cGlLTDR1bjAtcVFBUlFlbDI0MNIBrAFBVV95cUxNSVJQYVRQRm9rQ3hHVGdRNk4yc043SnBlZEd3bGQ5OGMzTzhhbzlaWFd0UjFCYmo3T2RaRS1FNktuNkhjTy1IVG1ialdEeFJRUVJfTEgtQXJZemllNzgwLWtOM1FTTGk1SHEyTFNNMll1Rkw0SDhYSE9KVHktV3ZmU0VtSzhOTFRvYUFIM0swd2pGbVpsZXppTy12cHc2WHVTVzhRN19mRXk2Vmdz?oc=5",
       "source": "Tasnim",
       "published": "2026-12-26T10:54:41+00:00",
-      "score": 8.71,
+      "score": 8.48,
       "tags": [
         "closure",
         "tension"
@@ -44,7 +44,7 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-25T09:04:56+00:00",
-      "score": 8.24,
+      "score": 7.99,
       "tags": [
         "closure"
       ]
@@ -54,7 +54,7 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE42Y0FZdEtIYTdNNDM2NlFtbjZmdUllZHUta1dOZ21HYTFnY2FTZzdKUlM4V214Ui1GTk9QX1R1ZC02MXBERW9BUFA3UUZzanZpaVFtUTN4YXpvcjB3dWxmUWZHX19ZUUswS3FaendKdjhBb3ZwNVRYT252VEp6ZldyUzNTQ1gycEp6ZGZQSHJqOXQwck9EZlA3OWZSZTV2TDFhUEducHZsRXhCcUdFR0tHTQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-26T10:30:52+00:00",
-      "score": 7.72,
+      "score": 7.52,
       "tags": [
         "closure"
       ]
@@ -64,10 +64,20 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUhJSno0elAxNWtmcGRFejVmcS1Ob3lwY0NTVGdPS2ozd0ZGM2V1YVlWWVhtck92M21SQVV6bmV2cEJkZkZnNkdhLWEwRXdwaTBNOFdFTHRwLWxBdWxnZzdJSEdyLS1MRFBGWWg0b1U4RUZSNUd0UkIxYmFSSGFMQ0w3aDg0RGExUnZiWnBvUHVEWEJYelFKalJNTWJVYUNEUndnV9IBqgFBVV95cUxOYi1qTFZvM193ZEt0S0Nua1o5QmREeHMxUVNKcWJyc2JKTFhiaHFLN05fcDJ2ei16Zkp3NGRtVzRhbUZHdi0wU1pxR0JmQnhUYjY3TXVJa1BVcWtGZ1JvdmhuX0xvSGYyZHdJWE81UHRsbUhVNkN0QURHNXdRX01jY01EeUtOYVpYbnlSVnQxRkpSRlRhSnA0b0Jkd2RrV2xwWmMtclhHV1pTZw?oc=5",
       "source": "A News",
       "published": "2026-12-25T10:37:33+00:00",
-      "score": 7.49,
+      "score": 7.27,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "Shipping Slows After Iran Says it Has Again Shut the Strait of Hormuz - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTF5MXhpYXJ5YldtMW1FSDhMX0VjWkZjNVVPN1ZsMGdieUlCSlB2cnFhUS1TVHR2SzRHamZROFZLQmhZSVkwSUxBTjJMakVYNS1xXzJMaVZwYU9hZ0NOX0NwQWllbTZ6aXhoRUk2SHhody1GLThuMF9acGtsTFVENXZmWFZhQlhMNnowVjkxYmhEUUVCV1Q1OHE3OVJLQUc5SUE?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-12-25T15:59:06+00:00",
+      "score": 6.7,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -75,7 +85,7 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yNXNjSFUtZWl6azQ3VlBncjNCYVd2a3pCbEdrUjVqemF0RjNYOWZYVkUxdFpOVDJJUVhZU0JvQmtNOU1uM25xOW9WVXNUTkp3UGdFbjJnb0JoczVXVFlDSDVsQzdhTVhreUFSekxR?oc=5",
       "source": "DNE Africa",
       "published": "2026-12-24T12:35:25+00:00",
-      "score": 6.39,
+      "score": 6.17,
       "tags": [
         "closure",
         "tension"
@@ -86,16 +96,6 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NT0Z2UXF5Xy1BLVVrV3JXa3ZZZjV3eDhFcVgyRThKd2pFRldjR0ZvUjJyTGk4TjJpdndad0VFUUg1LTFrcXl6LUJQdw?oc=5",
       "source": "The New Region",
       "published": "2026-12-27T15:25:05+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz - Middle East Monitor",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDEtaURmZ3ZrOGpfVHkwc3ZKalc1d2J5NXpfNHJ5UVZaQUdpLU5pVUZNNTJORkZTelNSc2VGYUVpdTc1Yks4NmNkX2l2WlJCTGotU2lnOG1fbXhiRm1qY2tVaFBCWHVnQnEtM2ExcGhQa2FSZkh2bWtVQm54dmRCcmhIZ3VxUXN2bmI4NER1ak1YdVZCTGRWa0JraUFCS0x5SGZUajZiZ07SAa4BQVVfeXFMTnpsNy1CTjhRbmpWYk9wM1lORU53bTN4Wi1CLWV4RlpYQ1cxS1RjaVhtVzVhYlRkVVF3WldHQmpKWGxfY082bF9qMVJxT3hLQ2ZqLVVkd3hKWDM2WkQyYk54dE43S2VQQlp4cmZURlo1ZnBwZUFRQUxfTUFtRzBCNm91Ul94QjFXRzdIWUpoVldfWnJBb0lydEtSUGx3eHVKeDY2Mk1rWWQ4U1ZvYkNR?oc=5",
-      "source": "Middle East Monitor",
-      "published": "2026-12-27T13:32:51+00:00",
       "score": 6.0,
       "tags": [
         "closure"
@@ -122,13 +122,14 @@
       ]
     },
     {
-      "title": "Four Tankers Hit Mines near Strait of Hormuz - ASHARQ AL-AWSAT English",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3JmWW9NVXZyeXY5RWtxbjhvQkZBNC1FRkxIVWdPbk4tNjNFVmtxeWN1eld2MFRfNmlIZ0dWb3hHR0N1ekdERzBTRDhtUk9zT01SUDIyV21xYWZWZ2ZfalFvZlpaNUs2RVQ1WTNDUm9sV3NQdktIbUR5QVBpbXJHVFBuLTFIeHRybGc?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published": "2026-12-26T12:27:03+00:00",
-      "score": 5.86,
+      "title": "Four More Tankers Strike Sea Mines in Strait of Hormuz - Tasnim",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEZaS0tpNmp1djlhZVBzNW5LaWJfTFdZLTIyNkJfN2E0bGhIeXByR0JfNy1kTUc3YnJXbjM1enBIUmtMNU5KSFFwaDB4eFdHTGNVbG00cGdRLVVwSjBfV005dU1QNWllWE5zcGthVWt0WXRVS083eEFKN1lhWXRsTllTcVVObm1XREs3NXVzV0hkbUd0OHFUT0FzdFdlQk5oaFdld0FuTlRZMEnSAbABQVVfeXFMTXBSQmVOLUs2M1BRS3JtMU5OYUU2V3J1dHdiUXRPZXlmQ1pURHRseGN3Z2RlQjdjRE9tRU5Ra2hpeDRPZUFjbE0tUUw3NnZuMTdMYUVFbkVjS2N2YW01OXQ5X2FlTk5lWWh1V1JiQ3Z4OENVTElpUXllOXlKSUZKbVdQMTk3MFN3UmVRT1dMLWh1UzhoaDJqQ1lya2NyMW05eFhTOGc0d3h3UGVXaTZiTlM?oc=5",
+      "source": "Tasnim",
+      "published": "2026-12-24T05:39:14+00:00",
+      "score": 5.82,
       "tags": [
-        "closure"
+        "closure",
+        "tension"
       ]
     }
   ],
