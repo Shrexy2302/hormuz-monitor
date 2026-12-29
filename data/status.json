@@ -1,11 +1,22 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 252.5,
-  "closure_signals": 19,
-  "articles_scanned": 216,
-  "updated": "2026-12-28T19:39:32.778490+00:00",
+  "tension_index": 263.6,
+  "closure_signals": 20,
+  "articles_scanned": 217,
+  "updated": "2026-12-29T02:43:17.891606+00:00",
   "headlines": [
+    {
+      "title": "US military strikes Iranian sea drone possibly trying \u2018to lay mines\u2019 in Strait of Hormuz - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlBvMlI4cFNram5jWGZuSmtNU2xnVk1kcVc1bTl3ZUZjY0xqMHNDVGllY1dPaUFnLWtuUE1oYk9jTkpSeXRkcUF0VGMzVFhabUZSejVncjlZMm9MV1VNekVrSGVwejU3M19IaDROcmV0UVdIUEpjb05EVFB3T2hKc3B4aEt6MDFPY0HSAY8BQVVfeXFMT3RRelBJbWVmay1FOEZfbTRNMnV3S3VmNGdCaFpNbXlFNld1SWQ5UllQeTZZYXU5WEpHR19kbEJReE83cVpOWE5hQm1yMmJxakJYSEFxYW5ha3RGdk5JQmJrUzFGVjR2QUpySmlNdUdkaWczNF9lTm9na001ZE5zTUl3M2YtYUthVzlCRmluRnM?oc=5",
+      "source": "The Hill",
+      "published": "2026-12-29T00:45:00+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
     {
       "title": "Three More Tankers Strike Mines in Strait of Hormuz - Tasnim",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGhPOHplSVd0TmZIQlBGTjdkZm5sVi1IN1F5TGdIQmdwWHlMeXhGVk1jdGw5VEM0TUZZQ01iVUEyaHlrb1I2NE1aV0FjdHFHS0g0amlMZGJrY1BpQS1rcVI4SldTUW4xM0FlSUN5VHdaSkJTcGUwQjZESElDdDd6TjRmNnFORnA2UW8yRDVBYUluSUVKeXc3ckZiODhtb1ZvOS1oV1R3UdIBrAFBVV95cUxQSnlQTFhQdW9zOHo2N3dodFlRWlhOVUxETGdIRERObmlURFhCdE51UE4waGdBdG1MSjlMclg5Y1VqWEZLemNQTmpkakRUd0NGUHQtWlB4MWxxUlNGejY3RkJlSUUtSVpLMGlGdGdRdEZMTExlb3RSN2dWY21URm5QWnRlMFE3c21CaTRtQWJfZVpLR29pc25nQnRwS3l3dUpoNFhEX0VGNFhIUHNV?oc=5",
@@ -33,10 +44,20 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFhnT1hVRlVtNkVyZUhYZ3liMWpydm9tSU1QQ01FZ05QWHc2WGNidzZvQ1o0M3ZmeFFBZWRjR0tPSmQ2QV9leEY5T1JRQ09pbU1relQwNDIxWHhZNGlqUG5pRFVHbV94b00wcG0zLU1SLU5KVU1OS2JkRlFNbXg0ZUk1RmI4RzRPdm9rc2Nfb0xjamNmVkx3MnV3ZlAySGpMSlNzWGQwQmVRSDQwRkhjeGVQT0Y?oc=5",
       "source": "T\u00fcrkiye Today",
       "published": "2026-12-27T14:35:21+00:00",
-      "score": 8.75,
+      "score": 8.39,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "Russia\u2019s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz - EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDZLSFlxbEV4MzdBVjJLQjZJcGpWbzFnMVJPSlhDN2FJMjU5X1FnYVBMNXJvSWtIeElZcWhxRVBZcHBrakFJbi1QZ3hpR0VzMXBHdXQyXzlhYk5kS1cwRGlVdERoQjAxc25JMDdYTzM3Q2o2U0E2aHMyWEFVVDVSelNaalNUZ3Uzc0ZLcW92clFHTnZWbVM0ZkN3QmxZbHVlTVVIMm5WY2dNLU5ET2FLaUdB?oc=5",
+      "source": "EnergyNow",
+      "published": "2026-12-28T14:49:47+00:00",
+      "score": 8.0,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -54,20 +75,9 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1lQTG9IWjM0eU42ODhmaW5iejRtVXpPUGZFRW0wc3BzV0dTR1k2ckV3MzRoNEtrSGVJR1JFWTNNOTdWeWZ6Y2tGemZ2OEp3MHRqUXVnWldqdnl0XzFoc1hrTlFyVUpDSmxOXzRMZVdLY1Y1VzJlSWdheVlpOF9sM1hyM3MydDZrQXdrVmNrbnpldjd6T1E?oc=5",
       "source": "DD News",
       "published": "2026-12-27T17:09:04+00:00",
-      "score": 7.89,
+      "score": 7.57,
       "tags": [
         "closure"
-      ]
-    },
-    {
-      "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz - Tehran Times",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
-      "source": "Tehran Times",
-      "published": "2026-12-26T18:28:31+00:00",
-      "score": 7.74,
-      "tags": [
-        "closure",
-        "tension"
       ]
     },
     {
@@ -75,7 +85,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWRJSmNDWC1fU3RrV2szUGpWUEItV1VXNjhBTGl4WDV3N2JpMkczeDd4TUZiWnpIYkpVNnNHdzhBRHpsUUlzcGZNUDR0dVZFY2ktRlRNODQwUnR2cVM3M0Mxdm1jR2dENkxVWTVBZkQ1OGdvMVBsZmIzeEFwazRfbTVTMXZrOW1OVEZUMFpxUU9EU1F1cGlLTDR1bjAtcVFBUlFlbDI0MNIBrAFBVV95cUxNSVJQYVRQRm9rQ3hHVGdRNk4yc043SnBlZEd3bGQ5OGMzTzhhbzlaWFd0UjFCYmo3T2RaRS1FNktuNkhjTy1IVG1ialdEeFJRUVJfTEgtQXJZemllNzgwLWtOM1FTTGk1SHEyTFNNMll1Rkw0SDhYSE9KVHktV3ZmU0VtSzhOTFRvYUFIM0swd2pGbVpsZXppTy12cHc2WHVTVzhRN19mRXk2Vmdz?oc=5",
       "source": "Tasnim",
       "published": "2026-12-26T10:54:41+00:00",
-      "score": 7.36,
+      "score": 7.01,
       "tags": [
         "closure",
         "tension"
@@ -86,7 +96,7 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92UEg3a3ZDaTd6ZzRNZ2xLT0ZuS1Zpd0lCbjNqWlAzYmI4UGQ0QV9kTDVWSVU4bFhTX2VqRTl5azN6c1BRbWR0dDA0Qmw0T20tMk9aRFMzcmtSZjZERHFsN2x2cmRsdXdqTjl1OHlmVkMwUlEyQ2xuSndqWW9wMmM?oc=5",
       "source": "NewsCord",
       "published": "2026-12-26T08:00:00+00:00",
-      "score": 7.22,
+      "score": 6.86,
       "tags": [
         "closure",
         "tension"
@@ -97,20 +107,9 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-25T09:04:56+00:00",
-      "score": 6.75,
+      "score": 6.35,
       "tags": [
         "closure"
-      ]
-    },
-    {
-      "title": "Two tankers strike mines in Strait of Hormuz, Iran says - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXdnek8xc1g1aGhhMGRYVTJkelE5dlJDZ3gxTTlvb1NMTEJ5RWRvQ2JmX083b290VEtvbmNLWV9mYUFGR1RtVW9faTc0RUNac1RuOVhxTHdXdWtxWFMxcWJFWUpMOVcwUDJoNWUwNGdaVlJhSVlkdmYzMlJnV193QWU5VUY3aHNvaUJYMVNzVjVldw?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-25T10:03:37+00:00",
-      "score": 6.12,
-      "tags": [
-        "closure",
-        "tension"
       ]
     },
     {
@@ -135,7 +134,7 @@
     }
   ],
   "brent": {
-    "price": 87.95,
-    "change_pct": -0.31
+    "price": 88.8,
+    "change_pct": 0.92
   }
 }
