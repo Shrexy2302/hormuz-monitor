@@ -1,11 +1,43 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 263.6,
-  "closure_signals": 20,
-  "articles_scanned": 217,
-  "updated": "2026-12-29T02:43:17.891606+00:00",
+  "tension_index": 306.4,
+  "closure_signals": 21,
+  "articles_scanned": 221,
+  "updated": "2026-12-29T10:19:09.584260+00:00",
   "headlines": [
+    {
+      "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
+      "source": "EnergyNow.com",
+      "published": "2026-12-28T11:50:19+00:00",
+      "score": 10.0,
+      "tags": [
+        "closure"
+      ]
+    },
+    {
+      "title": "Iran claims three oil tankers struck mines in Strait of Hormuz - AzerNews",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kNXFYMnlSeGQwdER3M3kzclRuMEdwbFhKOUdYUTgwSkU5OENFY3Q1bE5LNXlhV2NiYkFnSE9BbDZKWWZFWDlhNUtnOE5SYUlUdjRwNw?oc=5",
+      "source": "AzerNews",
+      "published": "2026-12-29T07:28:00+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "US destroys Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz | LIVE BLOG - i24NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWHF6WkN0QTJwMkt2TF9aLVYtaGxORUg1aEhoaHNfTVAyVEJCcDhMbTdCTWV1NWNGQlNtV0FWY1NJYm9WekU4Z0NnaDJXMWVYSFNQeWxMUXdINHV6cnlwTGJHMVkyRldEb1p0U1poMGM4Q2RqLWtYN1hTV1JYdlNrY0E3NllMamI2Q3NyM28zWWw1RjN2NGdpTF9YaVdHZmpVTzBmMUdRSE54eGs5YThuT3ppajhrWjl5SElfdkkxNGR0cENvdGZodDltanMta2pJTENtVDF5eU1vTUsxc2dJ?oc=5",
+      "source": "i24NEWS",
+      "published": "2026-12-29T04:57:00+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
     {
       "title": "US military strikes Iranian sea drone possibly trying \u2018to lay mines\u2019 in Strait of Hormuz - The Hill",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlBvMlI4cFNram5jWGZuSmtNU2xnVk1kcVc1bTl3ZUZjY0xqMHNDVGllY1dPaUFnLWtuUE1oYk9jTkpSeXRkcUF0VGMzVFhabUZSejVncjlZMm9MV1VNekVrSGVwejU3M19IaDROcmV0UVdIUEpjb05EVFB3T2hKc3B4aEt6MDFPY0HSAY8BQVVfeXFMT3RRelBJbWVmay1FOEZfbTRNMnV3S3VmNGdCaFpNbXlFNld1SWQ5UllQeTZZYXU5WEpHR19kbEJReE83cVpOWE5hQm1yMmJxakJYSEFxYW5ha3RGdk5JQmJrUzFGVjR2QUpySmlNdUdkaWczNF9lTm9na001ZE5zTUl3M2YtYUthVzlCRmluRnM?oc=5",
@@ -22,7 +54,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGhPOHplSVd0TmZIQlBGTjdkZm5sVi1IN1F5TGdIQmdwWHlMeXhGVk1jdGw5VEM0TUZZQ01iVUEyaHlrb1I2NE1aV0FjdHFHS0g0amlMZGJrY1BpQS1rcVI4SldTUW4xM0FlSUN5VHdaSkJTcGUwQjZESElDdDd6TjRmNnFORnA2UW8yRDVBYUluSUVKeXc3ckZiODhtb1ZvOS1oV1R3UdIBrAFBVV95cUxQSnlQTFhQdW9zOHo2N3dodFlRWlhOVUxETGdIRERObmlURFhCdE51UE4waGdBdG1MSjlMclg5Y1VqWEZLemNQTmpkakRUd0NGUHQtWlB4MWxxUlNGejY3RkJlSUUtSVpLMGlGdGdRdEZMTExlb3RSN2dWY21URm5QWnRlMFE3c21CaTRtQWJfZVpLR29pc25nQnRwS3l3dUpoNFhEX0VGNFhIUHNV?oc=5",
       "source": "Tasnim",
       "published": "2026-12-28T06:48:26+00:00",
-      "score": 9.0,
+      "score": 8.82,
       "tags": [
         "closure",
         "tension"
@@ -33,7 +65,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmRXT2traFpBZUV5Nkl3dURDZFN6RDBSdE5rR3ZOd083QW9IdTZhaG1vaEQ0U01MbFE2THc4UDlaOVZacTQxU0ViXzYydGIxSjNlak42MjFSRWREbG1pbVFnbThCSjZPZE5ESGpTYllFUm5haXRRUWdtZ2dmS3E3cmpuNFZiR3l0Nk1XWEhrRFdvb1dJb1h6V251bm1nanQ3RG95XzVwa1k3N2l3TGhyRVFrbmxtaHJ0NXFnMXZUY0c?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-28T04:57:52+00:00",
-      "score": 9.0,
+      "score": 8.73,
       "tags": [
         "closure",
         "tension"
@@ -44,20 +76,10 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFhnT1hVRlVtNkVyZUhYZ3liMWpydm9tSU1QQ01FZ05QWHc2WGNidzZvQ1o0M3ZmeFFBZWRjR0tPSmQ2QV9leEY5T1JRQ09pbU1relQwNDIxWHhZNGlqUG5pRFVHbV94b00wcG0zLU1SLU5KVU1OS2JkRlFNbXg0ZUk1RmI4RzRPdm9rc2Nfb0xjamNmVkx3MnV3ZlAySGpMSlNzWGQwQmVRSDQwRkhjeGVQT0Y?oc=5",
       "source": "T\u00fcrkiye Today",
       "published": "2026-12-27T14:35:21+00:00",
-      "score": 8.39,
+      "score": 8.01,
       "tags": [
         "closure",
         "tension"
-      ]
-    },
-    {
-      "title": "Russia\u2019s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz - EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDZLSFlxbEV4MzdBVjJLQjZJcGpWbzFnMVJPSlhDN2FJMjU5X1FnYVBMNXJvSWtIeElZcWhxRVBZcHBrakFJbi1QZ3hpR0VzMXBHdXQyXzlhYk5kS1cwRGlVdERoQjAxc25JMDdYTzM3Q2o2U0E2aHMyWEFVVDVSelNaalNUZ3Uzc0ZLcW92clFHTnZWbVM0ZkN3QmxZbHVlTVVIMm5WY2dNLU5ET2FLaUdB?oc=5",
-      "source": "EnergyNow",
-      "published": "2026-12-28T14:49:47+00:00",
-      "score": 8.0,
-      "tags": [
-        "closure"
       ]
     },
     {
@@ -65,7 +87,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQUtRZ1IzQmVjOHdJZ3F0b2g0cEhJd2pvRnJnLWl2Z19ZR2U4am51emhuWFVYUWtGeHZIUldHRG5YR3BQZXVXeXRkb3VTSUh4aTgxdl94U2lxUDFjZ2RjdkNHaUpfMWp6YkxiNEpNUlNEc3Zpd1VBLXB3NGtNMF81NkVWNWFTY2UtaXVMQ19mU3RDTmhMRERoYjFJRlQ5dTNQWEluMm1DX3BudlBfNnhsVFFDcW1ubFVaeDFmOTFRSWVYYlJTY21SM0pERU5LdXZYbmJMQ2l6aDZOUHg4VmtmclgyV0F4ckZvRmRRUWtuMGM1NUFOcXlVUWdLSEM1Ui1NbzdDS3lUU1M?oc=5",
       "source": "CNA",
       "published": "2026-12-28T04:10:05+00:00",
-      "score": 8.0,
+      "score": 7.73,
       "tags": [
         "closure"
       ]
@@ -75,9 +97,20 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1lQTG9IWjM0eU42ODhmaW5iejRtVXpPUGZFRW0wc3BzV0dTR1k2ckV3MzRoNEtrSGVJR1JFWTNNOTdWeWZ6Y2tGemZ2OEp3MHRqUXVnWldqdnl0XzFoc1hrTlFyVUpDSmxOXzRMZVdLY1Y1VzJlSWdheVlpOF9sM1hyM3MydDZrQXdrVmNrbnpldjd6T1E?oc=5",
       "source": "DD News",
       "published": "2026-12-27T17:09:04+00:00",
-      "score": 7.57,
+      "score": 7.24,
       "tags": [
         "closure"
+      ]
+    },
+    {
+      "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz - Tehran Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
+      "source": "Tehran Times",
+      "published": "2026-12-26T18:28:31+00:00",
+      "score": 7.01,
+      "tags": [
+        "closure",
+        "tension"
       ]
     },
     {
@@ -85,7 +118,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWRJSmNDWC1fU3RrV2szUGpWUEItV1VXNjhBTGl4WDV3N2JpMkczeDd4TUZiWnpIYkpVNnNHdzhBRHpsUUlzcGZNUDR0dVZFY2ktRlRNODQwUnR2cVM3M0Mxdm1jR2dENkxVWTVBZkQ1OGdvMVBsZmIzeEFwazRfbTVTMXZrOW1OVEZUMFpxUU9EU1F1cGlLTDR1bjAtcVFBUlFlbDI0MNIBrAFBVV95cUxNSVJQYVRQRm9rQ3hHVGdRNk4yc043SnBlZEd3bGQ5OGMzTzhhbzlaWFd0UjFCYmo3T2RaRS1FNktuNkhjTy1IVG1ialdEeFJRUVJfTEgtQXJZemllNzgwLWtOM1FTTGk1SHEyTFNNMll1Rkw0SDhYSE9KVHktV3ZmU0VtSzhOTFRvYUFIM0swd2pGbVpsZXppTy12cHc2WHVTVzhRN19mRXk2Vmdz?oc=5",
       "source": "Tasnim",
       "published": "2026-12-26T10:54:41+00:00",
-      "score": 7.01,
+      "score": 6.63,
       "tags": [
         "closure",
         "tension"
@@ -96,45 +129,15 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92UEg3a3ZDaTd6ZzRNZ2xLT0ZuS1Zpd0lCbjNqWlAzYmI4UGQ0QV9kTDVWSVU4bFhTX2VqRTl5azN6c1BRbWR0dDA0Qmw0T20tMk9aRFMzcmtSZjZERHFsN2x2cmRsdXdqTjl1OHlmVkMwUlEyQ2xuSndqWW9wMmM?oc=5",
       "source": "NewsCord",
       "published": "2026-12-26T08:00:00+00:00",
-      "score": 6.86,
+      "score": 6.48,
       "tags": [
         "closure",
         "tension"
       ]
-    },
-    {
-      "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
-      "source": "EnergyNow.com",
-      "published": "2026-12-25T09:04:56+00:00",
-      "score": 6.35,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran reports two oil tankers hit mines in Strait of Hormuz - AzerNews",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uMlV4ekZXemFsSFpyQllQMFhmTXotZFZrLWdtMEdPVHFLMXFMd1B3MDdLMlk4Wjd0c2RjVWJDUUdtRHJwQi1HdW5qcHo2Zk4tdzVyZw?oc=5",
-      "source": "AzerNews",
-      "published": "2026-12-28T11:57:00+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Iran says three more tankers have collided with naval mines in the Strait of Hormuz - Dem\u00f3crata",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeGVWZU9XUVRjSng1WHRFWnBFdWZqS3BkaXppUDVXTU13MzNNbk5YT2xyalB0WjVrbERLVnJCSFpybmlHUGwteXU2NlJnVU9SamRBVjcwVV8wa2VmYU5SenQ0djcwQnVZdFd3T05ZekFlbWFCenJqbnZCOGdzeTY2QVoxN0EyQzZyaVExY3Vmblk3bU9uaFJ4dWp5MFZOUzg1a29zWF9UYkw0clRHaTQwdnBDM2ppR2I0MExzQjdLeUViT1dL0gHKAUFVX3lxTFA3VGVscmV2ckt6eVIxMmRsbzlLQ0taMHlNRGRXWmVCNGN4TWt6NkF3MmphekpseTdzazZZRVQzdE1BQmFNaVF2XzR5alpaOUwzclMtcGFVYUsxNndaN3VrNU40MlNmaWFKRkRRSVdhOWQ3MHlWVVBkeFJzQUJURUpfaWktRW45LXVJY19JTE9UNktDUFE2c19zUGREWVdyTmpjY2RaVHN0WU1XU1BzMUtJVFg5VnpYUmtfTkFOdDdfRzdkb0JjRnVEUUE?oc=5",
-      "source": "Dem\u00f3crata",
-      "published": "2026-12-28T10:28:26+00:00",
-      "score": 6.0,
-      "tags": [
-        "closure"
-      ]
     }
   ],
   "brent": {
-    "price": 88.8,
-    "change_pct": 0.92
+    "price": 88.88,
+    "change_pct": 1.01
   }
 }
