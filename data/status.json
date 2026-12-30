@@ -1,17 +1,17 @@
 {
   "status": "CLOSED",
   "label": "Closure reported",
-  "tension_index": 386.4,
-  "closure_signals": 26,
-  "articles_scanned": 236,
-  "updated": "2026-12-29T23:49:39.371616+00:00",
+  "tension_index": 393.3,
+  "closure_signals": 28,
+  "articles_scanned": 233,
+  "updated": "2026-12-30T04:29:59.562167+00:00",
   "headlines": [
     {
       "title": "Iran Declares Strait of Hormuz Closed as \u2018Unauthorised\u2019 Vessel Hit - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
       "source": "EnergyNow.com",
       "published": "2026-12-28T11:50:19+00:00",
-      "score": 9.33,
+      "score": 9.07,
       "tags": [
         "closure"
       ]
@@ -32,6 +32,17 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1FuaEw4b3pWbnNzZkJadlluNFVGVXdkOGZVMWk4a3UxTGo0cTNUY3Q1eTc3azRlU0pLQ1FrU0s0YXpVRVJhbnNQNUhsT2lyWEkzTmVOS3JIRVZrMkZZQW5kMU50V0FVSmp2UGxLdFBJbE15Z3BJZXhPMkYxRG5xVXNwbmhWRExSWXh6ck90Ql81aHJTeFk2Uk4wME5uZw?oc=5",
       "source": "Naharnet",
       "published": "2026-12-29T12:32:00+00:00",
+      "score": 9.0,
+      "tags": [
+        "closure",
+        "tension"
+      ]
+    },
+    {
+      "title": "US Aircraft Destroys Iranian Sea Drone Suspected Of Laying Mines In Strait Of Hormuz - Marine Insight",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbzdUbU1FT25PUVRUdmEzNGVzOGZMNVJWTEZrSHYxOHZ4OWNvTUVfemdHLUZDU1hHTjhrYnoxeHJKQXlvMXJnUEp4OG5wbmlScXVrRFB5LUhxTlBYTmxGeXNuQWpKVC1aUW1EeHp6Q0lVNXNvOVV5ZVVmYVVlcTJSNkN3?oc=5",
+      "source": "Marine Insight",
+      "published": "2026-12-29T11:39:28+00:00",
       "score": 9.0,
       "tags": [
         "closure",
@@ -76,10 +87,20 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlBvMlI4cFNram5jWGZuSmtNU2xnVk1kcVc1bTl3ZUZjY0xqMHNDVGllY1dPaUFnLWtuUE1oYk9jTkpSeXRkcUF0VGMzVFhabUZSejVncjlZMm9MV1VNekVrSGVwejU3M19IaDROcmV0UVdIUEpjb05EVFB3T2hKc3B4aEt6MDFPY0HSAY8BQVVfeXFMT3RRelBJbWVmay1FOEZfbTRNMnV3S3VmNGdCaFpNbXlFNld1SWQ5UllQeTZZYXU5WEpHR19kbEJReE83cVpOWE5hQm1yMmJxakJYSEFxYW5ha3RGdk5JQmJrUzFGVjR2QUpySmlNdUdkaWczNF9lTm9na001ZE5zTUl3M2YtYUthVzlCRmluRnM?oc=5",
       "source": "The Hill",
       "published": "2026-12-29T00:45:00+00:00",
-      "score": 9.0,
+      "score": 8.81,
       "tags": [
         "closure",
         "tension"
+      ]
+    },
+    {
+      "title": "How the blockade of the Strait of Hormuz changed the world economy \u00b7 EIA - eia.media",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xRE5Mc1RSWEtmQzVOVnNIa3V1WUVoMXIxMGo3TS1PaVdaQXJGUl9DQXFrQVRSSHU5TWhFcm5ZLVFRSk5tT3p1dHlvN040X2JZamdvQXh0TGlEZ0RVa2ExMFlRS1RKTWt0WjF2cmx1cm9odWlyTm9Z?oc=5",
+      "source": "eia.media",
+      "published": "2026-12-30T01:43:16+00:00",
+      "score": 8.0,
+      "tags": [
+        "closure"
       ]
     },
     {
@@ -87,7 +108,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGhPOHplSVd0TmZIQlBGTjdkZm5sVi1IN1F5TGdIQmdwWHlMeXhGVk1jdGw5VEM0TUZZQ01iVUEyaHlrb1I2NE1aV0FjdHFHS0g0amlMZGJrY1BpQS1rcVI4SldTUW4xM0FlSUN5VHdaSkJTcGUwQjZESElDdDd6TjRmNnFORnA2UW8yRDVBYUluSUVKeXc3ckZiODhtb1ZvOS1oV1R3UdIBrAFBVV95cUxQSnlQTFhQdW9zOHo2N3dodFlRWlhOVUxETGdIRERObmlURFhCdE51UE4waGdBdG1MSjlMclg5Y1VqWEZLemNQTmpkakRUd0NGUHQtWlB4MWxxUlNGejY3RkJlSUUtSVpLMGlGdGdRdEZMTExlb3RSN2dWY21URm5QWnRlMFE3c21CaTRtQWJfZVpLR29pc25nQnRwS3l3dUpoNFhEX0VGNFhIUHNV?oc=5",
       "source": "Tasnim",
       "published": "2026-12-28T06:48:26+00:00",
-      "score": 8.15,
+      "score": 7.92,
       "tags": [
         "closure",
         "tension"
@@ -98,7 +119,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmRXT2traFpBZUV5Nkl3dURDZFN6RDBSdE5rR3ZOd083QW9IdTZhaG1vaEQ0U01MbFE2THc4UDlaOVZacTQxU0ViXzYydGIxSjNlak42MjFSRWREbG1pbVFnbThCSjZPZE5ESGpTYllFUm5haXRRUWdtZ2dmS3E3cmpuNFZiR3l0Nk1XWEhrRFdvb1dJb1h6V251bm1nanQ3RG95XzVwa1k3N2l3TGhyRVFrbmxtaHJ0NXFnMXZUY0c?oc=5",
       "source": "Anadolu Ajans\u0131",
       "published": "2026-12-28T04:57:52+00:00",
-      "score": 8.06,
+      "score": 7.82,
       "tags": [
         "closure",
         "tension"
@@ -109,35 +130,14 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDZLSFlxbEV4MzdBVjJLQjZJcGpWbzFnMVJPSlhDN2FJMjU5X1FnYVBMNXJvSWtIeElZcWhxRVBZcHBrakFJbi1QZ3hpR0VzMXBHdXQyXzlhYk5kS1cwRGlVdERoQjAxc25JMDdYTzM3Q2o2U0E2aHMyWEFVVDVSelNaalNUZ3Uzc0ZLcW92clFHTnZWbVM0ZkN3QmxZbHVlTVVIMm5WY2dNLU5ET2FLaUdB?oc=5",
       "source": "EnergyNow",
       "published": "2026-12-28T14:49:47+00:00",
-      "score": 7.6,
-      "tags": [
-        "closure"
-      ]
-    },
-    {
-      "title": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran - T\u00fcrkiye Today",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFhnT1hVRlVtNkVyZUhYZ3liMWpydm9tSU1QQ01FZ05QWHc2WGNidzZvQ1o0M3ZmeFFBZWRjR0tPSmQ2QV9leEY5T1JRQ09pbU1relQwNDIxWHhZNGlqUG5pRFVHbV94b00wcG0zLU1SLU5KVU1OS2JkRlFNbXg0ZUk1RmI4RzRPdm9rc2Nfb0xjamNmVkx3MnV3ZlAySGpMSlNzWGQwQmVRSDQwRkhjeGVQT0Y?oc=5",
-      "source": "T\u00fcrkiye Today",
-      "published": "2026-12-27T14:35:21+00:00",
-      "score": 7.34,
-      "tags": [
-        "closure",
-        "tension"
-      ]
-    },
-    {
-      "title": "CNA938 Rewind - Closure of Strait of Hormuz; Asia will disproportionately feel the brunt of the impact in the near term - CNA",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQUtRZ1IzQmVjOHdJZ3F0b2g0cEhJd2pvRnJnLWl2Z19ZR2U4am51emhuWFVYUWtGeHZIUldHRG5YR3BQZXVXeXRkb3VTSUh4aTgxdl94U2lxUDFjZ2RjdkNHaUpfMWp6YkxiNEpNUlNEc3Zpd1VBLXB3NGtNMF81NkVWNWFTY2UtaXVMQ19mU3RDTmhMRERoYjFJRlQ5dTNQWEluMm1DX3BudlBfNnhsVFFDcW1ubFVaeDFmOTFRSWVYYlJTY21SM0pERU5LdXZYbmJMQ2l6aDZOUHg4VmtmclgyV0F4ckZvRmRRUWtuMGM1NUFOcXlVUWdLSEM1Ui1NbzdDS3lUU1M?oc=5",
-      "source": "CNA",
-      "published": "2026-12-28T04:10:05+00:00",
-      "score": 7.13,
+      "score": 7.39,
       "tags": [
         "closure"
       ]
     }
   ],
   "brent": {
-    "price": 86.81,
-    "change_pct": -0.42
+    "price": 86.29,
+    "change_pct": -1.02
   }
 }
